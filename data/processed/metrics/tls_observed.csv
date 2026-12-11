@@ -1,0 +1,107 @@
+category,sec_protocol,sec_cipher,sec_issuer,requests,hosts
+adblock,TLS 1.2,AES_128_GCM,Amazon RSA 2048 M01,2,1
+adblock,TLS 1.2,AES_128_GCM,Amazon RSA 2048 M04,3,2
+adblock,TLS 1.2,AES_128_GCM,Encryption Everywhere DV TLS CA - G2,1,1
+adblock,TLS 1.2,AES_128_GCM,GeoTrust TLS ECC CA G1,2,2
+adblock,TLS 1.2,AES_128_GCM,GlobalSign Atlas R3 DV TLS CA 2026 Q1,1,1
+adblock,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M01,1,1
+adblock,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M04,24,3
+adblock,TLS 1.3,AES_128_GCM,DigiCert Global G2 TLS RSA SHA256 2020 CA1,38,6
+adblock,TLS 1.3,AES_128_GCM,Go Daddy Secure Certificate Authority - G2,2,1
+adblock,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA DV E36,2,1
+adblock,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA DV R36,1,1
+adblock,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA OV R36,1,1
+adblock,TLS 1.3,AES_128_GCM,WE1,23,3
+adblock,TLS 1.3,AES_128_GCM,WE2,13,3
+adblock,TLS 1.3,AES_128_GCM,WR3,10,7
+adblock,TLS 1.3,AES_128_GCM,YE1,29,1
+adblock,TLS 1.3,AES_128_GCM,YE2,2,2
+adblock,TLS 1.3,AES_128_GCM,YR1,7,2
+adblock,TLS 1.3,AES_128_GCM,ZeroSSL RSA DV SSL CA 2,2,2
+adblock,TLS 1.3,AES_256_GCM,DigiCert Global G2 TLS RSA SHA256 2020 CA1,1,1
+adblock,TLS 1.3,AES_256_GCM,Sectigo Public Server Authentication CA DV R36,1,1
+adblock,TLS 1.3,AES_256_GCM,WE2,22,1
+adblock,TLS 1.3,AES_256_GCM,YE1,2,1
+adblock,TLS 1.3,AES_256_GCM,YR1,8,1
+adblock,,,,74,56
+notes_capture,TLS 1.2,AES_128_GCM,Amazon ECDSA 256 M04,2,1
+notes_capture,TLS 1.2,AES_128_GCM,Amazon RSA 2048 M04,1,1
+notes_capture,TLS 1.3,AES_128_GCM,Amazon ECDSA 256 M01,1,1
+notes_capture,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M01,13,1
+notes_capture,TLS 1.3,AES_128_GCM,Amazon RSA 2048 S20,11,1
+notes_capture,TLS 1.3,AES_128_GCM,Certainly Intermediate R1,3,1
+notes_capture,TLS 1.3,AES_128_GCM,GlobalSign Atlas R3 DV TLS CA 2025 Q4,1,1
+notes_capture,TLS 1.3,AES_128_GCM,WE1,5,5
+notes_capture,TLS 1.3,AES_128_GCM,WE2,2,2
+notes_capture,TLS 1.3,AES_128_GCM,WR3,5,2
+notes_capture,TLS 1.3,AES_128_GCM,YE2,20,1
+notes_capture,TLS 1.3,AES_256_GCM,Microsoft TLS G2 RSA CA OCSP 16,1,1
+notes_capture,TLS 1.3,AES_256_GCM,WE2,1,1
+notes_capture,,,,19,11
+privacy_vpn,TLS 1.2,AES_128_GCM,Certainly Intermediate R1,1,1
+privacy_vpn,TLS 1.2,AES_128_GCM,Sectigo Public Server Authentication CA DV R36,1,1
+privacy_vpn,TLS 1.2,AES_128_GCM,YR1,1,1
+privacy_vpn,TLS 1.2,AES_256_GCM,DigiCert Global G2 TLS RSA SHA256 2020 CA1,1,1
+privacy_vpn,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M01,10,5
+privacy_vpn,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M04,5,4
+privacy_vpn,TLS 1.3,AES_128_GCM,Cloudflare TLS Issuing ECC CA 4,2,1
+privacy_vpn,TLS 1.3,AES_128_GCM,DigiCert Global G2 TLS RSA SHA256 2020 CA1,2,1
+privacy_vpn,TLS 1.3,AES_128_GCM,GeoTrust TLS RSA CA G1,17,1
+privacy_vpn,TLS 1.3,AES_128_GCM,GlobalSign ECC OV SSL CA 2018,1,1
+privacy_vpn,TLS 1.3,AES_128_GCM,SSL.com SSL Intermediate CA ECC R2,2,2
+privacy_vpn,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA DV R36,25,3
+privacy_vpn,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA OV R36,3,2
+privacy_vpn,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA OV R40,1,1
+privacy_vpn,TLS 1.3,AES_128_GCM,WE1,24,12
+privacy_vpn,TLS 1.3,AES_128_GCM,WE2,10,4
+privacy_vpn,TLS 1.3,AES_128_GCM,WR3,12,2
+privacy_vpn,TLS 1.3,AES_128_GCM,YE2,4,2
+privacy_vpn,TLS 1.3,AES_128_GCM,YR1,215,4
+privacy_vpn,TLS 1.3,AES_128_GCM,YR2,2,2
+privacy_vpn,TLS 1.3,AES_256_GCM,DigiCert Global G2 TLS RSA SHA256 2020 CA1,10,3
+privacy_vpn,TLS 1.3,AES_256_GCM,DigiCert Global G3 TLS ECC SHA384 2020 CA1,1,1
+privacy_vpn,TLS 1.3,AES_256_GCM,GlobalSign ECC OV SSL CA 2018,9,1
+privacy_vpn,TLS 1.3,AES_256_GCM,Microsoft TLS G2 RSA CA OCSP 02,1,1
+privacy_vpn,TLS 1.3,AES_256_GCM,Sectigo Public Server Authentication CA DV R36,2,1
+privacy_vpn,TLS 1.3,AES_256_GCM,Sectigo Public Server Authentication CA OV R36,2,2
+privacy_vpn,TLS 1.3,AES_256_GCM,YE1,2,2
+privacy_vpn,TLS 1.3,AES_256_GCM,YR1,9,4
+privacy_vpn,TLS 1.3,AES_256_GCM,YR2,28,3
+privacy_vpn,TLS 1.3,CHACHA20_POLY1305,Amazon RSA 2048 M04,1,1
+privacy_vpn,,,,22,9
+productivity,TLS 1.2,AES_128_GCM,Amazon RSA 2048 M04,8,1
+productivity,TLS 1.2,AES_256_GCM,Microsoft TLS G2 RSA CA OCSP 10,1,1
+productivity,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M01,34,8
+productivity,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M04,39,9
+productivity,TLS 1.3,AES_128_GCM,DigiCert G5 TLS RSA4096 SHA384 2021 CA1,2,1
+productivity,TLS 1.3,AES_128_GCM,GeoTrust TLS RSA CA G1,20,2
+productivity,TLS 1.3,AES_128_GCM,GlobalSign RSA OV SSL CA 2018,1,1
+productivity,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA OV R40,1,1
+productivity,TLS 1.3,AES_128_GCM,WE1,27,6
+productivity,TLS 1.3,AES_128_GCM,WE2,28,5
+productivity,TLS 1.3,AES_128_GCM,YE1,15,3
+productivity,TLS 1.3,AES_128_GCM,YE2,12,3
+productivity,TLS 1.3,AES_128_GCM,YR2,7,3
+productivity,TLS 1.3,AES_256_GCM,DigiCert Global G3 TLS ECC SHA384 2020 CA1,38,1
+productivity,TLS 1.3,AES_256_GCM,GlobalSign ECC OV SSL CA 2018,22,3
+productivity,TLS 1.3,AES_256_GCM,WE2,2,2
+productivity,,,,135,28
+shopping,TLS 1.2,AES_128_GCM,Amazon RSA 2048 M04,1,1
+shopping,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M01,20,3
+shopping,TLS 1.3,AES_128_GCM,Amazon RSA 2048 M04,17,7
+shopping,TLS 1.3,AES_128_GCM,DigiCert EV RSA CA G2,49,3
+shopping,TLS 1.3,AES_128_GCM,DigiCert Global G2 TLS RSA SHA256 2020 CA1,29,6
+shopping,TLS 1.3,AES_128_GCM,Go Daddy Secure Certificate Authority - G2,1,1
+shopping,TLS 1.3,AES_128_GCM,Sectigo Public Server Authentication CA OV R36,10,1
+shopping,TLS 1.3,AES_128_GCM,Thawte TLS RSA CA G1,1,1
+shopping,TLS 1.3,AES_128_GCM,WE1,71,9
+shopping,TLS 1.3,AES_128_GCM,WE2,10,3
+shopping,TLS 1.3,AES_128_GCM,WR3,1,1
+shopping,TLS 1.3,AES_128_GCM,YE1,32,3
+shopping,TLS 1.3,AES_128_GCM,YR2,9,1
+shopping,TLS 1.3,AES_256_GCM,DigiCert Global G2 TLS RSA SHA256 2020 CA1,8,4
+shopping,TLS 1.3,AES_256_GCM,GeoTrust TLS RSA CA G1,38,5
+shopping,TLS 1.3,AES_256_GCM,Microsoft TLS G2 RSA CA OCSP 02,5,1
+shopping,TLS 1.3,AES_256_GCM,Microsoft TLS G2 RSA CA OCSP 04,3,1
+shopping,TLS 1.3,AES_256_GCM,WE2,1,1
+shopping,,,,63,21

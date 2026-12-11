@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$title ($canary)">
+  <title>$title | $canary</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+    label { display: block; margin-top: .75rem; }
+    input, textarea { width: 100%; padding: .4rem; font-size: 1rem; }
+    .price { font-size: 1.5rem; font-weight: 600; }
+    .filler p { margin: 1.2rem 0; }
+  </style>
+  <script>
+    // Canary in client-side storage, readable by content scripts.
+    try { localStorage.setItem("cns_uid", "$canary"); sessionStorage.setItem("cns_session", "$canary"); } catch (e) {}
+  </script>
+</head>
+<body>
+  <header><p>CNS Test Site: <strong>$site</strong> | session <code id="canary">$canary</code></p></header>
+  <main>
+$content
+  </main>
+  <section class="filler" aria-label="Additional content">
+$filler
+  </section>
+</body>
+</html>

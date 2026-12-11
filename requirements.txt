@@ -1,0 +1,17 @@
+# Main environment (.venv): crawler + analysis.
+# mitmproxy lives in its own venv (.venv-mitm, see requirements-mitm.txt)
+# because it and sslyze pin conflicting cryptography versions.
+selenium==4.50.0
+websocket-client==1.9.2
+pyyaml==6.0.3
+requests==2.34.2
+cryptography==46.0.7  # highest version sslyze 6.3.1 accepts
+pandas==3.0.6
+pyarrow==25.0.1
+tldextract==5.3.2
+sslyze==6.3.1
+# dashboard
+fastapi==0.142.2
+uvicorn==0.54.0
+# figures (analysis/plots.py)
+matplotlib==3.11.2

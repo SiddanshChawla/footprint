@@ -1,0 +1,45 @@
+# Fixed browsing workload, identical for baseline and extension runs.
+#
+# URL placeholders:
+#   {canary}   unique token for this (run, page), see common/canary.py
+#   {testsite} the controlled test domain from settings.yaml (cnstest.test)
+#
+# Actions run in order after the page loads, then the crawler waits out the
+# remaining dwell time. Available: scroll, fill_forms, submit_form,
+# play_video, select_text.
+
+pages:
+  # Controlled pages (canaries in URL, title, body, cookie, localStorage, forms)
+  - name: shop_product
+    url: "https://shop.{testsite}/p/{canary}?ref={canary}"
+    actions: [scroll, select_text]
+  - name: checkout_form
+    url: "https://checkout.{testsite}/?cid={canary}"
+    actions: [fill_forms, scroll]
+  - name: login_form
+    url: "https://login.{testsite}/?cid={canary}"
+    actions: [fill_forms, submit_form]
+  - name: search_results
+    url: "https://search.{testsite}/search?q={canary}+wireless+headphones"
+    actions: [scroll]
+  - name: news_article
+    url: "https://news.{testsite}/article/{canary}"
+    actions: [scroll, select_text]
+
+  # Real sites that commonly trigger extensions. The extra query parameter
+  # carries a canary so full-URL (history) leakage is detectable.
+  - name: amazon_search
+    url: "https://www.amazon.com/s?k=wireless+headphones&cns={canary}"
+    actions: [scroll]
+  - name: ebay_search
+    url: "https://www.ebay.com/sch/i.html?_nkw=laptop&cns={canary}"
+    actions: [scroll]
+  - name: youtube_video
+    url: "https://www.youtube.com/watch?v=jNQXAC9IVRw&cns={canary}"
+    actions: [play_video]
+  - name: wikipedia_article
+    url: "https://en.wikipedia.org/wiki/Web_browser?cns={canary}"
+    actions: [scroll, select_text]
+  - name: bbc_news
+    url: "https://www.bbc.com/news?cns={canary}"
+    actions: [scroll]

@@ -1,0 +1,24 @@
+metric,hosts,of
+supports_ssl_3_0,2,344
+supports_tls_1_0,98,344
+supports_tls_1_1,108,344
+supports_tls_1_2,344,344
+supports_tls_1_3,309,344
+issuer_org=Google Trust Services,102,344
+issuer_org=Amazon,76,344
+issuer_org=Let's Encrypt,56,344
+issuer_org=DigiCert Inc,49,344
+issuer_org=Sectigo Limited,25,344
+issuer_org=GlobalSign nv-sa,14,344
+issuer_org=Microsoft Corporation,8,344
+"issuer_org=GoDaddy.com, Inc.",4,344
+issuer_org=ZeroSSL GmbH,3,344
+issuer_org=Certainly,2,344
+issuer_org=Trust Provider B.V.,2,344
+issuer_org=SSL Corp,1,344
+"issuer_org=DigiCert, Inc.",1,344
+issuer_org=SSL Corporation,1,344
+grade=A,61,344
+grade=A-,85,344
+grade=B,196,344
+grade=F,2,344

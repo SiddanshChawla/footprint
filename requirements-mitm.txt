@@ -1,0 +1,3 @@
+# Proxy environment (.venv-mitm). The addon in proxy/ only imports
+# mitmproxy and the standard library.
+mitmproxy==12.2.3

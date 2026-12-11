@@ -1,0 +1,242 @@
+etld1,n_extensions,n_categories,categories,requests,is_tracker,org
+google.com,10,4,"adblock,notes_capture,productivity,shopping",43,True,Google
+gstatic.com,9,5,"adblock,notes_capture,privacy_vpn,productivity,shopping",50,False,Google
+google-analytics.com,8,4,"adblock,notes_capture,privacy_vpn,productivity",56,True,Google Analytics (Google)
+youtube.com,7,2,"adblock,productivity",152,False,Youtube (Google)
+googleapis.com,7,4,"adblock,notes_capture,productivity,shopping",102,False,Google Ads (Google)
+cloudflare.com,4,2,"productivity,shopping",205,False,Cloudflare
+bbci.co.uk,4,2,"privacy_vpn,productivity",157,False,
+bbc-reporting-api.app,4,2,"notes_capture,productivity",52,False,
+githubusercontent.com,3,2,"adblock,privacy_vpn",856,False,
+media-amazon.com,3,2,"privacy_vpn,productivity",296,False,Amazon.com
+bing.com,3,2,"privacy_vpn,shopping",137,True,Microsoft
+wikipedia.org,3,1,productivity,43,False,
+wikimedia.org,3,2,"privacy_vpn,productivity",18,False,
+amazonaws.com,3,3,"notes_capture,privacy_vpn,shopping",16,False,Amazon.com
+doubleclick.net,3,3,"adblock,productivity,shopping",14,True,Google Ads (Google)
+dianomi.com,3,3,"privacy_vpn,productivity,shopping",11,True,Dianomi
+amazon-adsystem.com,3,3,"adblock,privacy_vpn,productivity",10,True,Amazon.com
+adblockplus.org,2,1,adblock,44,False,
+pubmatic.com,2,2,"adblock,shopping",42,True,PubMatic
+microsoft.com,2,2,"notes_capture,productivity",28,False,Microsoft
+pango-cloud.com,2,1,privacy_vpn,24,False,
+hsselite.com,2,1,privacy_vpn,20,False,
+amazon.com,2,2,"productivity,shopping",19,False,Amazon.com
+googlesyndication.com,2,2,"privacy_vpn,shopping",19,True,Google Ads (Google)
+googlevideo.com,2,1,adblock,16,False,Youtube (Google)
+cxense.com,2,2,"privacy_vpn,productivity",14,True,Piano Software
+dotmetrics.net,2,2,"privacy_vpn,productivity",10,True,Dotmetrics
+eyeo.com,2,1,adblock,10,False,
+adsrvr.org,2,1,adblock,8,True,The Trade Desk
+avcdn.net,2,1,privacy_vpn,8,False,
+cloudfront.net,2,2,"privacy_vpn,productivity",8,False,Amazon.com
+ebaystatic.com,2,2,"privacy_vpn,productivity",8,True,eBay
+optimizely.com,2,2,"privacy_vpn,productivity",7,True,Optimizely
+yellowblue.io,2,2,"adblock,privacy_vpn",3,True,Unity (ironSource)
+monica.im,1,1,productivity,335,False,
+capitaloneshopping.com,1,1,shopping,236,False,
+pbapi.xyz,1,1,adblock,206,False,
+sider.ai,1,1,productivity,167,False,
+coupert.com,1,1,shopping,160,True,
+hola.org,1,1,privacy_vpn,151,True,
+joinhoney.com,1,1,shopping,149,False,PayPal
+standsapp.org,1,1,adblock,144,False,
+quillbot.com,1,1,productivity,135,False,
+retailmenot.com,1,1,shopping,134,False,
+ecbsn.com,1,1,shopping,101,False,
+grammarly.com,1,1,productivity,101,True,
+hypothes.is,1,1,notes_capture,91,False,
+grammarly.io,1,1,productivity,89,True,
+ajay.app,1,1,adblock,84,False,
+coupertsh.com,1,1,shopping,80,False,
+ghostery.com,1,1,privacy_vpn,76,False,
+honey.io,1,1,shopping,75,False,
+coupert.io,1,1,shopping,72,False,
+rakuten.com,1,1,shopping,64,True,Rakuten
+mywot.com,1,1,shopping,60,False,
+zotero.org,1,1,notes_capture,60,False,
+avast.com,1,1,privacy_vpn,57,False,
+ziffmedia.app,1,1,shopping,57,False,
+falais.com,1,1,privacy_vpn,56,False,
+nextgenshopping.com,1,1,shopping,53,False,
+bmtr.org,1,1,privacy_vpn,52,False,
+loom.com,1,1,notes_capture,48,False,
+duckduckgo.com,1,1,privacy_vpn,44,False,
+avira.com,1,1,shopping,42,False,
+nr-data.net,1,1,shopping,42,True,New Relic
+wappalyzer.com,1,1,productivity,40,False,
+momentumdash.com,1,1,productivity,36,False,
+windows.net,1,1,shopping,32,False,Microsoft
+adblockultimate.net,1,1,adblock,26,False,
+returnyoutubedislikeapi.com,1,1,productivity,25,False,
+antpeak.com,1,1,privacy_vpn,24,False,
+browsec.com,1,1,privacy_vpn,24,False,
+ivaws.com,1,1,shopping,24,False,
+piano.io,1,1,productivity,24,False,Piano Software
+clarity.ms,1,1,productivity,22,True,Microsoft
+sidercontent.com,1,1,productivity,22,False,
+googleusercontent.com,1,1,productivity,21,False,Google
+atlassian.com,1,1,notes_capture,20,True,Atlassian
+amplitude.com,1,1,productivity,19,True,Amplitude
+typekit.net,1,1,shopping,19,False,Adobe
+urban-vpn.com,1,1,privacy_vpn,18,False,
+1password.com,1,1,productivity,16,False,
+adtidy.org,1,1,adblock,16,False,
+getadblock.com,1,1,adblock,16,False,Freshworks
+launchdarkly.com,1,1,notes_capture,16,True,
+bbc.com,1,1,productivity,15,False,
+keepa.com,1,1,shopping,15,False,
+cdnnetwork.fun,1,1,privacy_vpn,13,False,
+cachequick.pro,1,1,privacy_vpn,12,False,
+castify.com,1,1,notes_capture,12,False,
+evernote.com,1,1,notes_capture,12,False,Bending Spoons
+rapidcdn.click,1,1,privacy_vpn,12,False,
+scribehow.com,1,1,notes_capture,12,False,
+servefaststatic.work,1,1,privacy_vpn,12,False,
+speedycdn.space,1,1,privacy_vpn,12,False,
+tampermonkey.net,1,1,productivity,12,False,
+rapidstaticserve.cc,1,1,privacy_vpn,11,False,
+the-ozone-project.com,1,1,productivity,11,True,The Ozone Project
+googletagmanager.com,1,1,productivity,10,True,Google Ads (Google)
+staticvaultcdn.xyz,1,1,privacy_vpn,10,False,
+edgecache.fun,1,1,privacy_vpn,9,False,
+quickcache.click,1,1,privacy_vpn,9,False,
+streamlineddata.space,1,1,privacy_vpn,9,False,
+adblock-for-youtube.com,1,1,adblock,8,False,
+cacheflow.pro,1,1,privacy_vpn,8,False,
+cdnaccelerate.xyz,1,1,privacy_vpn,8,False,
+darkreader.org,1,1,productivity,8,False,
+pinterest.com,1,1,shopping,8,True,Pinterest
+protected.net,1,1,adblock,8,False,
+screencastify.com,1,1,notes_capture,8,False,
+similarweb.com,1,1,shopping,8,False,
+speedstream.info,1,1,privacy_vpn,8,False,
+speedstream.live,1,1,privacy_vpn,8,False,
+stripe.com,1,1,productivity,8,False,Stripe
+awswaf.com,1,1,shopping,6,False,Amazon.com
+lokalise.com,1,1,privacy_vpn,6,False,
+cdnexpress.live,1,1,privacy_vpn,5,False,
+cdnnetwork.live,1,1,privacy_vpn,5,False,
+privacy-mgmt.com,1,1,productivity,5,True,Didomi
+proton.me,1,1,privacy_vpn,5,False,
+quickcache.website,1,1,privacy_vpn,5,False,
+1.1.1.1,1,1,privacy_vpn,4,False,
+adguard.com,1,1,adblock,4,False,
+adoric-om.com,1,1,privacy_vpn,4,True,Adoric Technologies
+alidns.com,1,1,privacy_vpn,4,False,
+appsflyer.com,1,1,privacy_vpn,4,True,AppsFlyer
+bidr.io,1,1,adblock,4,True,Beeswax
+cacheflow.live,1,1,privacy_vpn,4,False,
+cachequick.info,1,1,privacy_vpn,4,False,
+cachequick.live,1,1,privacy_vpn,4,False,
+cachequick.xyz,1,1,privacy_vpn,4,False,
+camelcamelcamel.com,1,1,shopping,4,False,
+cdnflow.net,1,1,privacy_vpn,4,False,
+cloudflare-dns.com,1,1,privacy_vpn,4,False,Cloudflare
+cognitivlabs.com,1,1,adblock,4,True,Cognitiv
+colorzilla.com,1,1,productivity,4,False,
+contentboost.click,1,1,privacy_vpn,4,False,
+contentboost.website,1,1,privacy_vpn,4,False,
+cookiebot.com,1,1,privacy_vpn,4,True,UserCentrics
+couponfollow.com,1,1,shopping,4,False,
+datadistribute.cloud,1,1,privacy_vpn,4,False,
+datadistribute.live,1,1,privacy_vpn,4,False,
+disconnect.me,1,1,adblock,4,False,
+dns.google,1,1,privacy_vpn,4,False,
+dv.tech,1,1,privacy_vpn,4,True,dv.tech
+edgeaccelerator.website,1,1,privacy_vpn,4,False,
+edgecache.online,1,1,privacy_vpn,4,False,
+edgecache.xyz,1,1,privacy_vpn,4,False,
+edigitalsurvey.com,1,1,privacy_vpn,4,True,
+eff.org,1,1,privacy_vpn,4,False,
+fastcontent.live,1,1,privacy_vpn,4,False,
+fastfetch.info,1,1,privacy_vpn,4,False,
+geosurf.io,1,1,privacy_vpn,4,False,
+getfireshot.com,1,1,notes_capture,4,False,
+ghostery.net,1,1,privacy_vpn,4,False,
+gptshere.com,1,1,productivity,4,False,
+ipify.org,1,1,notes_capture,4,False,ipify
+ipinfo.io,1,1,privacy_vpn,4,False,IDBLLC
+mixpanel.com,1,1,shopping,4,True,Mixpanel
+onenote.com,1,1,notes_capture,4,False,Microsoft
+onesignal.com,1,1,privacy_vpn,4,True,OneSignal
+opera.com,1,1,adblock,4,True,Opera Software
+poperblocker.com,1,1,adblock,4,True,
+posthog.com,1,1,productivity,4,True,posthog.com
+proigor.com,1,1,privacy_vpn,4,False,
+publicsuffix.org,1,1,privacy_vpn,4,False,
+raindrop.io,1,1,notes_capture,4,False,
+speedcurve.com,1,1,privacy_vpn,4,True,Embrace
+speedstream.click,1,1,privacy_vpn,4,False,
+speedycdn.xyz,1,1,privacy_vpn,4,False,
+split-tool.com,1,1,privacy_vpn,4,False,
+ssl-images-amazon.com,1,1,productivity,4,True,Amazon.com
+staticstream.org,1,1,privacy_vpn,4,False,
+temu.com,1,1,adblock,4,True,Pinduoduo
+tinypass.com,1,1,productivity,4,False,Piano Software
+totaladblock.com,1,1,adblock,4,True,
+touchvpn.net,1,1,privacy_vpn,4,False,
+twitter.com,1,1,productivity,4,True,Twitter
+windscribe.com,1,1,privacy_vpn,4,False,
+zorvian.com,1,1,privacy_vpn,4,False,
+at-o.net,1,1,privacy_vpn,3,True,Piano
+bd-assets.com,1,1,privacy_vpn,3,False,
+chartbeat.com,1,1,productivity,3,True,Chartbeat
+doubleverify.com,1,1,productivity,3,True,DoubleVerify
+permutive.app,1,1,productivity,3,True,Permutive
+staticvaultcdn.org,1,1,privacy_vpn,3,False,
+webcontentassessor.com,1,1,productivity,3,True,The Media Trust
+yahoo.com,1,1,adblock,3,True,Verizon Media
+adform.net,1,1,adblock,2,True,Adform
+adgrx.com,1,1,adblock,2,True,AdGear
+adkernel.com,1,1,adblock,2,True,Adkernel
+adnxs.com,1,1,adblock,2,True,Microsoft
+bidswitch.net,1,1,adblock,2,True,IPONWEB
+dotomi.com,1,1,adblock,2,True,Conversant
+edgeaccelerator.xyz,1,1,privacy_vpn,2,False,
+edgecache.live,1,1,privacy_vpn,2,False,
+everesttech.net,1,1,adblock,2,True,Adobe
+fastcontent.xyz,1,1,privacy_vpn,2,False,
+iqzonertb.live,1,1,adblock,2,False,
+mgid.com,1,1,adblock,2,True,MGID
+mxptint.net,1,1,adblock,2,True,Valassis Digital
+quantserve.com,1,1,adblock,2,True,Quantcast
+rapidcdn.xyz,1,1,privacy_vpn,2,False,
+simpli.fi,1,1,adblock,2,True,Simplifi Holdings
+swiftcdn.org,1,1,privacy_vpn,2,False,
+tapad.com,1,1,adblock,2,True,Tapad
+tribalfusion.com,1,1,adblock,2,True,Exponential Interactive
+1rx.io,1,1,adblock,1,True,RhythmOne
+a-mo.net,1,1,adblock,1,True,Monet Engine
+acuityplatform.com,1,1,adblock,1,True,AcuityAds
+adentifi.com,1,1,adblock,1,True,AdTheorent
+adtech.ink,1,1,adblock,1,True,adtech.ink
+advolve.io,1,1,adblock,1,True,advolve.io
+appier.net,1,1,adblock,1,True,Appier
+blismedia.com,1,1,adblock,1,True,Blis
+company-target.com,1,1,adblock,1,True,Demandbase
+contentnode.net,1,1,privacy_vpn,1,False,
+contextweb.com,1,1,adblock,1,True,Pulsepoint
+creativecdn.com,1,1,adblock,1,True,RTB House
+datadispatch.xyz,1,1,privacy_vpn,1,False,
+datafrenzy.org,1,1,privacy_vpn,1,False,
+deepintent.com,1,1,adblock,1,True,DeepIntent
+frmdom.com,1,1,privacy_vpn,1,False,
+fwmrm.net,1,1,adblock,1,True,FreeWheel
+gumgum.com,1,1,adblock,1,True,GumGum
+ipredictive.com,1,1,adblock,1,True,Adelphic
+krushmedia.com,1,1,adblock,1,True,krushmedia.com
+loopme.me,1,1,adblock,1,True,Brightcom
+loudecho.ai,1,1,adblock,1,False,
+mathtag.com,1,1,adblock,1,True,MediaMath
+outbrain.com,1,1,adblock,1,True,Outbrain
+pacvue.com,1,1,adblock,1,True,Pacvue
+rfihub.com,1,1,adblock,1,True,Zeta Global
+rtb-oveeo.com,1,1,adblock,1,False,rtb-oveeo.com
+seedtag.com,1,1,adblock,1,True,SEEDTAG ADVERTISING
+sitescout.com,1,1,adblock,1,True,Centro
+smartadserver.com,1,1,adblock,1,True,Smartadserver
+stackadapt.com,1,1,adblock,1,True,Collective Roll
+streamlineddata.pro,1,1,privacy_vpn,1,False,
+tracookiepixel.xyz,1,1,adblock,1,False,tracookiepixel.xyz
+turn.com,1,1,adblock,1,True,Amobee

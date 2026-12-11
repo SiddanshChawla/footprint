@@ -1,0 +1,16 @@
+cat_a,cat_b,shared,jaccard
+adblock,adblock,74,1.0
+adblock,notes_capture,4,0.044444444444444446
+adblock,privacy_vpn,5,0.02976190476190476
+adblock,productivity,7,0.058823529411764705
+adblock,shopping,5,0.04807692307692308
+notes_capture,notes_capture,20,1.0
+notes_capture,privacy_vpn,3,0.02586206896551724
+notes_capture,productivity,6,0.09090909090909091
+notes_capture,shopping,4,0.0784313725490196
+privacy_vpn,privacy_vpn,99,1.0
+privacy_vpn,productivity,12,0.08633093525179857
+privacy_vpn,shopping,5,0.03875968992248062
+productivity,productivity,52,1.0
+productivity,shopping,7,0.0875
+shopping,shopping,35,1.0

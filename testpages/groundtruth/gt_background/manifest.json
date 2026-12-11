@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "GT background beacons",
+  "version": "1.0.0",
+  "description": "Ground-truth extension: service-worker beacons (install, per-tab, periodic, plaintext HTTP).",
+  "permissions": [
+    "tabs",
+    "alarms"
+  ],
+  "host_permissions": [
+    "*://*.cnstest.test/*"
+  ],
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA777BaCJLAkTFTdSWYGG/Rxbo1TRfYg2Cyxk40pvMhiiJXovY2p03yJK/JACJdlVc8BzFqRw8fgUdtg3gDsrqNLbYQzilt646f1JnaPbYpCiDVrcgui0mT1U+7CmDrNKFV05MQFQEjuy5cwOngmT3SxZUvtv8f2d5cf0yfT62BBZjsvuk7Noo8cmrJFufMY2iYvFv2utoFCzeMFSvQRcD682ayW7ftka5YGH5HNLlTxOFsw7PWlRDHpN1wcySeRUKdx59GdYj4ZLojO0+LbfwqecPs+THZrZMZTe1y9NQ12Z0EBuvykyTSJMLN0Mc9Zk2mDOmBvgnl37JvhgSwusRXQIDAQAB"
+}

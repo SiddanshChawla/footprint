@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GT injected pixel",
+  "version": "1.0.0",
+  "description": "Ground-truth extension: content script injects a 1x1 tracking pixel into every page.",
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "inject.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApA/jqHYE+s7OGbrmVOIUIU6wX8qCzMxCZQlw3zm07SLWsKLlbk6gvix3/CemrxNzdYFOebK6h9MEimeGVfuBlB3Nh86+I0rCTvWiQE+2S+h1H8HEY4hwpLGjLoAhus0rxcDtpRSf49Y9vG0/roAruSx8UnDneepdsTDkkEx4c0Ke0CHvdjLQaB1DlnNAKZRXuXrf3maD4vBvWHK8LRAmcGjbd9ozJk0Ywdohw7we0vhQZYhnBL9KyI86Qe81mz6QQbi5QnhSzMJbYLd+WnhjJsOuHFgT8/pD8fXdIYQrNX9EWr1vExAXJLbKdY1vJ7Eni3N2SCP5fronKzIXx9zajwIDAQAB"
+}

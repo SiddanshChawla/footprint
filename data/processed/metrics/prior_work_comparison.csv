@@ -1,0 +1,41 @@
+metric,study,value,note
+sample,"Starov & Nikiforakis, WWW 2017","10,000","10,000 most popular Chrome extensions (Sec. 2)"
+sample,"Ex-Ray (Weissbacher et al.), ACSAC 2017","10,691","all Chrome store extensions with >1,000 installs (Abstract, Sec. 4)"
+sample,"Arcanum (Xie et al.), USENIX Security 2024","113,099",all functional Chrome Web Store extensions (Table 4); 58.89% MV3 in 2023 (Sec. 2.3)
+manifest,"Starov & Nikiforakis, WWW 2017",MV2,predates MV3
+manifest,"Ex-Ray (Weissbacher et al.), ACSAC 2017",MV2,predates MV3
+manifest,"Arcanum (Xie et al.), USENIX Security 2024",MV2 + MV3,Chromium build that runs both (Sec. 4.1)
+method,"Starov & Nikiforakis, WWW 2017","dynamic; mitmproxy; 780 URLs on top-50 Alexa sites + form submits; decode-and-search (URL, base64, gzip, JSON)",Sec. 2
+method,"Ex-Ray (Weissbacher et al.), ACSAC 2017",network-traffic volume vs. amount of history (regression) + manual triage; URL honeypot,Sec. 2-3
+method,"Arcanum (Xie et al.), USENIX Security 2024",dynamic taint tracking in Chromium on 7 sensitive sites; no user interaction,"Abstract, Sec. 4.1, 5"
+history_leak,"Starov & Nikiforakis, WWW 2017",618 (6.3%),"browsing/search history to third parties; 245 accidental, 188 intentional, 185 both (Sec. 3.1)"
+history_leak,"Ex-Ray (Weissbacher et al.), ACSAC 2017",184 (1.7%) confirmed; 212 (2.0%) flagged,"Sec. 4 (counts; % of 10,691 computed by us)"
+history_leak,"Arcanum (Xie et al.), USENIX Security 2024","3,028 (2.68%) any sensitive data; URL-level is most common (51.2% of flagged)","Table 4, Sec. 4.4"
+search_leak,"Starov & Nikiforakis, WWW 2017",included in the 618,history and search reported together (Sec. 3.1)
+search_leak,"Ex-Ray (Weissbacher et al.), ACSAC 2017",n/r,
+search_leak,"Arcanum (Xie et al.), USENIX Security 2024",n/r,
+form_or_content_leak,"Starov & Nikiforakis, WWW 2017",4 (0.04%) form data,"Sec. 3.1 (count; % of 10,000 computed by us)"
+form_or_content_leak,"Ex-Ray (Weissbacher et al.), ACSAC 2017",n/r,
+form_or_content_leak,"Arcanum (Xie et al.), USENIX Security 2024",202 (0.18%) page content,"Sec. 4.5 (count; % of 113,099 computed by us)"
+plaintext_leak,"Starov & Nikiforakis, WWW 2017",n/r,
+plaintext_leak,"Ex-Ray (Weissbacher et al.), ACSAC 2017",n/r,
+plaintext_leak,"Arcanum (Xie et al.), USENIX Security 2024",65 (0.06%) over HTTP,"Sec. 4.7 (count; % of 113,099 computed by us)"
+top_destinations,"Starov & Nikiforakis, WWW 2017","google-analytics.com (1,700 ext.), google.com (936), googleapis.com (828), gstatic.com (823), doubleclick.net (818)","all third-party calls, Table 1"
+top_destinations,"Ex-Ray (Weissbacher et al.), ACSAC 2017",n/r,
+top_destinations,"Arcanum (Xie et al.), USENIX Security 2024",n/r,
+disclosure,"Starov & Nikiforakis, WWW 2017",only 10% of leaking extensions mention a privacy policy in their store description,Sec. 3.1
+disclosure,"Ex-Ray (Weissbacher et al.), ACSAC 2017",n/r,
+disclosure,"Arcanum (Xie et al.), USENIX Security 2024",52.01% of flagged extensions had no privacy policy; 11.39% of content collectors with one didn't list website content,"Sec. 4.8 (store data, Oct 2023)"
+shopping,"Starov & Nikiforakis, WWW 2017",20.7% accidental / 21.0% intentional leakage (highest category),Table 2
+shopping,"Ex-Ray (Weissbacher et al.), ACSAC 2017",n/r,
+shopping,"Arcanum (Xie et al.), USENIX Security 2024",n/r,but 4 of the top 10 flagged by users are shopping tools (Table 5)
+sample,"Footprint (this study), 2026",65,top extensions by users in 5 categories (incl. some with a public privacy record)
+manifest,"Footprint (this study), 2026",MV3,all verified MV3 by the downloader
+method,"Footprint (this study), 2026","Chrome NetLog + DevTools + activity log attribution, mitmproxy content, baseline diff; 3 proxied + 1 native session; seeded identifiers on 10 pages incl. typed forms",PLAN.md Sec. 3-6
+history_leak,"Footprint (this study), 2026",12 (18.5%) strict; 18 (27.7%) incl. page-side destinations,seeded page identifier (in URL/title/body) left the browser in extension traffic
+search_leak,"Footprint (this study), 2026",6 (9.2%),seeded search query
+form_or_content_leak,"Footprint (this study), 2026",2 (3.1%),typed form values / keystrokes
+plaintext_leak,"Footprint (this study), 2026",0 (0.0%),1 (1.5%) sent any extension traffic over HTTP
+top_destinations,"Footprint (this study), 2026","google.com (10 ext.), gstatic.com (9 ext.), google-analytics.com (8 ext.), youtube.com (7 ext.), googleapis.com (7 ext.)",top_domains.csv
+disclosure,"Footprint (this study), 2026",65 of 65 link a privacy policy; 11 of 12 strict leakers disclose web history/content/activity,declares no data collection yet leaked: Stands AdBlocker
+shopping,"Footprint (this study), 2026",6 (54.5%) of shopping extensions leaked (strict),"highest category, as in 2017"

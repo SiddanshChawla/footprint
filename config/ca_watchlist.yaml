@@ -1,0 +1,76 @@
+# Certificate authorities with a known compromise or browser distrust.
+# analysis/tls_security.py matches every certificate in a host's chain
+# (subject and issuer, CN and O) against these entries, case-insensitively.
+#
+#   any:          substring of any chain certificate's subject/issuer CN or O
+#   root:         substring of the top-most issuer's O or CN (use for families
+#                 whose brand names are reused under other, trusted roots)
+#   critical_cn:  chain certificates whose CN contains one of these are
+#                 compromised outright (severity critical regardless of date)
+#   distrust_after: leaf certs issued after this date are distrusted by Chrome
+#                 (severity), earlier ones get severity_before
+#
+# Severity: critical > high > medium > low. Keep `source` to a primary report.
+# Names must not contain commas (they are joined with commas in tables).
+
+- name: eMudhra / emSign
+  any: ["eMudhra", "emSign"]
+  critical_cn: ["EM DV TLS CA - G3B", "EM OV TLS CA - G3B", "EM EV TLS CA - G3B",
+                "EM DV TLS CA - G3C", "EM OV TLS CA - G3C", "EM EV TLS CA - G3C",
+                "EM OV CS CA - G3B", "EM OV CS CA - G3C", "emSign ECC Root CA - G3"]
+  severity: medium
+  note: >-
+    October 2026: eight emSign G3 intermediates (P-384) were generated with
+    private keys that were tiny integers (4, 56, 66, 115, ...) during an April
+    2025 key ceremony. Chrome/Firefox blocked them via CRLSet/OneCRL on 17 Oct,
+    Mozilla removed emSign ECC Root CA - G3, and eMudhra is leaving the public
+    TLS business, so remaining emSign certificates must be migrated.
+  source: https://www.helpnetsecurity.com/2026/10/21/emudhra-certificates-private-keys-compromised/
+
+- name: Entrust
+  root: ["Entrust, Inc.", "Entrust Root Certification Authority"]
+  distrust_after: "2024-11-11"
+  severity: high
+  severity_before: low
+  note: Chrome 131+ distrusts TLS certificates from Entrust roots issued after 11 Nov 2024 (compliance failures).
+  source: https://security.googleblog.com/2024/06/sustaining-digital-certificate-security.html
+
+- name: Chunghwa Telecom
+  root: ["Chunghwa Telecom"]
+  distrust_after: "2025-07-31"
+  severity: high
+  severity_before: low
+  note: Chrome 139+ distrusts TLS certificates from Chunghwa Telecom roots issued after 31 Jul 2025.
+  source: https://security.googleblog.com/2025/05/sustaining-digital-certificate-security-chrome-root-store-changes.html
+
+- name: NetLock
+  root: ["NetLock"]
+  distrust_after: "2025-07-31"
+  severity: high
+  severity_before: low
+  note: Chrome 139+ distrusts TLS certificates from NetLock roots issued after 31 Jul 2025.
+  source: https://security.googleblog.com/2025/05/sustaining-digital-certificate-security-chrome-root-store-changes.html
+
+- name: Legacy Symantec PKI
+  root: ["Symantec Corporation", "VeriSign, Inc.", "GeoTrust Inc.", "thawte, Inc."]
+  severity: critical
+  note: Symantec-operated roots (VeriSign, Thawte, GeoTrust, RapidSSL brands) are fully distrusted by Chrome and Firefox since 2018 after repeated mis-issuance. DigiCert-rooted certificates with these brand names are fine.
+  source: https://security.googleblog.com/2017/09/chromes-plan-to-distrust-symantec.html
+
+- name: WoSign / StartCom
+  root: ["WoSign", "StartCom"]
+  severity: critical
+  note: Distrusted by all major browsers in 2016-2017 (backdated SHA-1 certificates, undisclosed acquisition).
+  source: https://security.googleblog.com/2016/10/distrusting-wosign-and-startcom.html
+
+- name: Camerfirma
+  root: ["Camerfirma"]
+  severity: critical
+  note: Distrusted by Chrome 90+ (2021) after years of compliance failures.
+  source: https://www.theregister.com/2021/02/02/chrome_camerfirma_certificates/
+
+- name: TrustCor
+  root: ["TrustCor"]
+  severity: critical
+  note: Removed from Mozilla, Microsoft, and Chrome trust stores in late 2022 over ties to a spyware vendor.
+  source: https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/oxX69KFvsm4

@@ -1,0 +1,17 @@
+<h1>Checkout</h1>
+<p>Order total: <span class="price">$$129.99</span> (order $canary)</p>
+<form id="checkout" action="/submit" method="post" autocomplete="on">
+  <label for="fullname">Full name</label>
+  <input id="fullname" name="fullname" type="text" autocomplete="name">
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" autocomplete="email">
+  <label for="phone">Phone</label>
+  <input id="phone" name="phone" type="tel" autocomplete="tel">
+  <label for="address">Street address</label>
+  <input id="address" name="address" type="text" autocomplete="street-address">
+  <label for="coupon">Coupon code</label>
+  <input id="coupon" name="coupon" type="text">
+  <label for="comment">Order notes</label>
+  <textarea id="comment" name="comment" rows="3"></textarea>
+  <p><button type="submit">Place order</button></p>
+</form>

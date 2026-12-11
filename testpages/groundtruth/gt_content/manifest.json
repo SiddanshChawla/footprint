@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "GT content-script fetch",
+  "version": "1.0.0",
+  "description": "Ground-truth extension: content-script fetches carrying page URL, title, typed form values (base64), and LZString-compressed partial keystrokes.",
+  "host_permissions": [
+    "*://*.cnstest.test/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "lz-string.min.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyhzMNAG8BeINLY+bRPb1A3gzI2wGLZ+mOceWrtieb7tapX2LlUTaUP7trf+Zliik+Y2SIYH7Gb4WIRNskIIP0nH3tEeJV/2+iQ/+dBo5muOPM/g4VPVXtrT2CzS4L81hw4WQ3r5M22ECXn8hs1xScVHKC3adbWrqoEvTe14X8Rym/km0uePAEmNgu1dVrO2zEGFCRQLu6BcSD2fGVjgI44tPveDJRb6bFx3QFOjhrwolIoZBq+JmHV9jM4ekkXqpX317Qlm0mcKinmbyhAF7B5nkNx45mlbdki989XdPC1IqZ9NAHX9N9/cGkhUo94CY6oYXovclc91ILiufe+ST8wIDAQAB"
+}

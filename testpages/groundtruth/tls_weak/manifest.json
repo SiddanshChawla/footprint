@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "TLS test: weak servers",
+  "version": "1.0.0",
+  "description": "Test extension: contacts badssl.com hosts with deliberately broken TLS (old protocols, weak ciphers, expired/self-signed/SHA-1 certificates, plain HTTP) so the TLS/CA grading can be checked against known answers.",
+  "permissions": [
+    "alarms"
+  ],
+  "host_permissions": [
+    "*://*.badssl.com/*"
+  ],
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs+5HfjrRfPPN0HjnJNxTRzduqzxO5hgrTBEKd5/+g2TVJqtXL17BoNkdSDHXlQ6Vfkv5pNZ8YRBxjbqQ4rBonE1ZOQbUfkqmyTUmKcY8H3v4ECEgNTAjIUId+4a2xJlc90QNh8SXdvIrBv7Id0dZjiX/illWAg8QxsfySlsiJQ/y6tt3uUcs/t3+N1mLXbT/VNZebkWUyQxCNdqu16h3AmeLGzVHS8dMFdtukBq3PcTCcVUgoyjp52/JiKnJosJFMFzuPrVe9/CcEJ6w8YTnKmsxEJeT69MOCo9xQ7BKgBvD1o+V63BKL/RF6UN713aYTBxf2eDHr7uqKDNeqMoFPQIDAQAB"
+}

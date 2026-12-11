@@ -1,0 +1,11 @@
+ext_id,name,study,prior_finding,footprint_2026,still_leaks
+bmnlcjabgnpnenekpadlanbbkooimhnj,PayPal Honey,"Starov & Nikiforakis, WWW 2017",Table 4: leaks history via HTTP Referer (1 party),leaked seeded page ID to s.joinhoney.com,True
+bmnlcjabgnpnenekpadlanbbkooimhnj,PayPal Honey,"Arcanum (Xie et al.), USENIX Security 2024","Table 5 #1: URL, timestamp via fetch/storage",leaked seeded page ID to s.joinhoney.com,True
+eofcbnmajmjmplflapaojjnihcjkigck,Avast SafePrice,"Starov & Nikiforakis, WWW 2017",Table 4: leaks history via HTTP Referer (1 party),"leaked seeded page ID, search query to v2.auc.avira.com",True
+eofcbnmajmjmplflapaojjnihcjkigck,Avast SafePrice,"Arcanum (Xie et al.), USENIX Security 2024","Table 5 #3: URL via XMLHttpRequest, encoded","leaked seeded page ID, search query to v2.auc.avira.com",True
+gomekmidlodglbbmalcneegieacbdmki,Avast Online Security,"Starov & Nikiforakis, WWW 2017",Table 4: leaks history via HTTP Referer (1 party),"leaked seeded page ID, search query to urlite.ff.avast.com",True
+chhjbpecpncaggjpdakmflnfcopglcmi,Rakuten Cash Back,"Starov & Nikiforakis, WWW 2017","Table 4 (as Ebates Cash Back, renamed Rakuten in 2019): Referer leak to 2 parties","leaked seeded page ID to api.rakuten.com, events.engager.ecbsn.com",True
+nenlahapcbofgnanklpelkaejcehkggg,Capital One Shopping,"Arcanum (Xie et al.), USENIX Security 2024","Table 5 #4: URL, title, device via fetch/XHR/storage/DOM",leaked seeded page ID to track.capitaloneshopping.com,True
+bihmplhobchoageeokmgbdihknkjbknd,Touch VPN,"Arcanum (Xie et al.), USENIX Security 2024","Table 5 #5: URL, country (storage)","no leak observed; changes Chrome's proxy (1233 requests rerouted), so its content was not inspectable",False
+gkojfkhlekighikafcpjkiklfbnlmeio,Hola VPN,"Arcanum (Xie et al.), USENIX Security 2024",Table 5 #7: URL via XMLHttpRequest/storage,"no leak observed; changes Chrome's proxy (110 requests rerouted), so its content was not inspectable",False
+iidnbdjijdkbmajdffnidomddglmieko,QuillBot,"Arcanum (Xie et al.), USENIX Security 2024","Table 5 #10: device info, encoded","leaked seeded page ID, typed comment to api2.amplitude.com, stream.quillbot.com",True

@@ -1,0 +1,542 @@
+ext_id,category,mode,etld1,requests,runs_seen,req_bytes,resp_bytes,fqdns,pct_plaintext,phases,median_gap_s,gap_cv,is_tracker,tracker_lists,org,party
+aapbdbdomjkkjkaonfhkkikfgjllcleb,productivity,mitm,googleapis.com,3,3,0.0,6255.0,translate-pa.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+aapbdbdomjkkjkaonfhkkikfgjllcleb,productivity,native,googleapis.com,1,1,0.0,0.0,translate-pa.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+aeblfdkhhhdcdjpifhhbdiojplfjncoa,productivity,mitm,1password.com,12,3,2136.0,229260.0,"my.1password.com,watchtower.1password.com",0.0,install_idle,0.0060000419616699,1.4934951243855972,False,,,first
+aeblfdkhhhdcdjpifhhbdiojplfjncoa,productivity,mitm,bbc-reporting-api.app,12,3,2039.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2660000324249267,1.321975202166187,False,,,third
+aeblfdkhhhdcdjpifhhbdiojplfjncoa,productivity,native,1password.com,4,1,0.0,0.0,"my.1password.com,watchtower.1password.com",0.0,install_idle,0.0049998760223388,1.726090027827418,False,,,first
+aeblfdkhhhdcdjpifhhbdiojplfjncoa,productivity,native,bbc-reporting-api.app,2,1,0.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2230000495910644,,False,,,third
+bgnkhhnnamicmpeenaelnjfhikgbkllg,adblock,mitm,adtidy.org,12,3,0.0,744537.0,"chrome.adtidy.org,filters.adtidy.org,link.adtidy.org",0.0,install_idle,0.505000114440918,1.239289560529039,False,,,third
+bgnkhhnnamicmpeenaelnjfhikgbkllg,adblock,native,adtidy.org,4,1,0.0,0.0,"chrome.adtidy.org,filters.adtidy.org,link.adtidy.org",0.0,install_idle,0.681999921798706,1.3590607401797956,False,,,third
+bgnkhhnnamicmpeenaelnjfhikgbkllg,adblock,mitm,adguard.com,3,3,0.0,82369.0,welcome.adguard.com,0.0,install_idle,,,False,,,first
+bgnkhhnnamicmpeenaelnjfhikgbkllg,adblock,native,adguard.com,1,1,0.0,0.0,welcome.adguard.com,0.0,install_idle,,,False,,,first
+bhlhnicpbhignbdhedgjhgdocnmhomnp,productivity,mitm,colorzilla.com,3,3,0.0,7752.0,www.colorzilla.com,0.0,install_idle,,,False,,,first
+bhlhnicpbhignbdhedgjhgdocnmhomnp,productivity,native,colorzilla.com,1,1,0.0,0.0,www.colorzilla.com,0.0,install_idle,,,False,,,first
+bhmmomiinigofkjcapegjjndpbikblnp,shopping,mitm,mywot.com,45,3,10275.0,67201.0,"analytics.api.mywot.com,app.mywot.com,growthbook.mywot.com,mywot.com,score.mywot.com,secure.mywot.com,static.mywot.com,user.api.mywot.com",0.0,"browse,install_idle",0.0085000991821289,3.601261317073144,False,,,first
+bhmmomiinigofkjcapegjjndpbikblnp,shopping,native,mywot.com,15,1,0.0,0.0,"analytics.api.mywot.com,app.mywot.com,growthbook.mywot.com,mywot.com,score.mywot.com,secure.mywot.com,static.mywot.com,user.api.mywot.com",0.0,"browse,install_idle",0.0049999952316284,3.69230287776537,False,,,first
+bhmmomiinigofkjcapegjjndpbikblnp,shopping,mitm,googleapis.com,3,3,0.0,5511.0,fonts.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+bhmmomiinigofkjcapegjjndpbikblnp,shopping,mitm,gstatic.com,3,3,0.0,129408.0,fonts.gstatic.com,0.0,browse,,,False,,Google,third
+bhmmomiinigofkjcapegjjndpbikblnp,shopping,native,googleapis.com,1,1,0.0,0.0,fonts.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+bhmmomiinigofkjcapegjjndpbikblnp,shopping,native,gstatic.com,1,1,0.0,0.0,fonts.gstatic.com,0.0,browse,,,False,,Google,third
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,mitm,pango-cloud.com,9,3,426.0,67998.0,api.pango-cloud.com,0.0,install_idle,0.2120000123977661,0.4608287756377929,False,,,third
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,mitm,google-analytics.com,6,3,855.0,210.0,www.google-analytics.com,0.0,install_idle,0.0009999275207519,0.8660254037844386,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,mitm,hsselite.com,3,3,0.0,1137.0,www.hsselite.com,0.0,install_idle,,,False,,,third
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,mitm,touchvpn.net,3,3,0.0,0.0,touchvpn.net,0.0,install_idle,,,False,,,first
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,native,pango-cloud.com,3,1,0.0,0.0,api.pango-cloud.com,0.0,install_idle,0.1590000391006469,,False,,,third
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,native,google-analytics.com,2,1,0.0,0.0,www.google-analytics.com,0.0,install_idle,0.0009999275207519,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,native,hsselite.com,1,1,0.0,0.0,www.hsselite.com,0.0,install_idle,,,False,,,third
+bihmplhobchoageeokmgbdihknkjbknd,privacy_vpn,native,touchvpn.net,1,1,0.0,0.0,touchvpn.net,0.0,install_idle,,,False,,,first
+bjfhmglciegochdpefhhlphglcehbmek,notes_capture,mitm,hypothes.is,69,3,0.0,7695.0,"h-websocket.hypothes.is,hypothes.is",0.0,"browse,install_idle",3.2925000190734863,1.17563506200047,False,,,first
+bjfhmglciegochdpefhhlphglcehbmek,notes_capture,native,hypothes.is,22,1,0.0,0.0,"h-websocket.hypothes.is,hypothes.is",0.0,"browse,install_idle",3.69599986076355,1.151014702548904,False,,,first
+bjfhmglciegochdpefhhlphglcehbmek,notes_capture,mitm,google.com,3,3,0.0,0.0,analytics.google.com,0.0,post_idle,,,True,"easyprivacy,disconnect",Google,third
+bkdgflcldnnnapblkhphbgpggdiikppg,privacy_vpn,mitm,duckduckgo.com,33,3,0.0,5314254.0,"duckduckgo.com,improving.duckduckgo.com,staticcdn.duckduckgo.com",0.0,install_idle,0.0019999742507934,1.4621987035272703,False,,,first
+bkdgflcldnnnapblkhphbgpggdiikppg,privacy_vpn,native,duckduckgo.com,11,1,0.0,0.0,"duckduckgo.com,improving.duckduckgo.com,staticcdn.duckduckgo.com",0.0,install_idle,0.001500129699707,1.5375882850376634,False,,,first
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,mitm,pbapi.xyz,181,3,1036699.0,1008375.0,"analytics.pbapi.xyz,api.pbapi.xyz,app.pbapi.xyz",0.0,"browse,install_idle",0.0220000743865966,3.7820117959089177,False,,,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,pubmatic.com,39,1,0.0,0.0,"image2.pubmatic.com,image4.pubmatic.com,image6.pubmatic.com,simage2.pubmatic.com,simage4.pubmatic.com",0.0,browse,0.0664999485015869,1.8626693308215048,True,"easylist,disconnect,ddg",PubMatic,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,mitm,googleapis.com,25,3,0.0,18000.0,fonts.googleapis.com,0.0,"browse,install_idle",25.22850000858307,1.5217179368962968,False,,Google Ads (Google),third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,pbapi.xyz,25,1,0.0,0.0,"analytics.pbapi.xyz,api.pbapi.xyz,app.pbapi.xyz",0.0,"browse,install_idle",0.0580000877380371,2.5878227029619016,False,,,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,googleapis.com,21,1,0.0,0.0,fonts.googleapis.com,0.0,"browse,install_idle",1.7339999675750732,2.58608779443362,False,,Google Ads (Google),third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,mitm,google-analytics.com,12,3,8736.0,0.0,www.google-analytics.com,0.0,install_idle,0.0300002098083496,1.3868389208503549,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,mitm,google.com,9,3,0.0,0.0,analytics.google.com,0.0,post_idle,0.0015000104904174,0.8197393115004372,True,"easyprivacy,disconnect",Google,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,google-analytics.com,8,1,0.0,0.0,www.google-analytics.com,0.0,"browse,install_idle",0.2420001029968261,1.8253923012965456,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,bidr.io,4,1,0.0,0.0,match.prod.bidr.io,0.0,browse,0.6159999370574951,0.2366073823520507,True,"easyprivacy,disconnect,ddg",Beeswax,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,cognitivlabs.com,4,1,0.0,0.0,beacon.lynx.cognitivlabs.com,0.0,browse,0.2759997844696045,0.3875376078560359,True,"easyprivacy,disconnect,ddg",Cognitiv,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,opera.com,4,1,0.0,0.0,"t.adx.opera.com,t.oa.opera.com",0.0,browse,0.8440001010894775,0.9149762384931552,True,"easylist,easyprivacy,disconnect,ddg",Opera Software,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,temu.com,4,1,0.0,0.0,www.temu.com,0.0,browse,1.9550001621246336,0.5814321304146741,True,"disconnect,ddg",Pinduoduo,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,mitm,poperblocker.com,3,3,0.0,1101.0,poperblocker.com,0.0,install_idle,,,True,easylist,,first
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,yahoo.com,3,1,0.0,0.0,ups.analytics.yahoo.com,0.0,browse,0.0105000734329223,,True,"easyprivacy,disconnect,ddg",Verizon Media,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,mitm,youtube.com,2,2,6854.0,80499.0,www.youtube.com,0.0,browse,,,False,,Youtube (Google),third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,adform.net,2,1,0.0,0.0,c1.adform.net,0.0,browse,0.0369999408721923,,True,"easylist,disconnect,ddg",Adform,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,adgrx.com,2,1,0.0,0.0,cm.adgrx.com,0.0,browse,0.8769998550415039,,True,"easylist,disconnect,ddg",AdGear,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,adkernel.com,2,1,0.0,0.0,"dsp.adkernel.com,sync.adkernel.com",0.0,browse,0.053999900817871,,True,"easylist,disconnect,ddg",Adkernel,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,adnxs.com,2,1,0.0,0.0,"ib.adnxs.com,secure.adnxs.com",0.0,browse,1.2269999980926514,,True,"easylist,disconnect,ddg",Microsoft,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,bidswitch.net,2,1,0.0,0.0,"r.bidswitch.net,x.bidswitch.net",0.0,browse,0.1329998970031738,,True,"easylist,easyprivacy,disconnect,ddg",IPONWEB,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,dotomi.com,2,1,0.0,0.0,pubmatic-match.dotomi.com,0.0,browse,0.5739998817443848,,True,"easylist,disconnect,ddg",Conversant,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,everesttech.net,2,1,0.0,0.0,sync-tm.everesttech.net,0.0,browse,0.5479998588562012,,True,"easyprivacy,disconnect,ddg",Adobe,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,iqzonertb.live,2,1,0.0,0.0,sync.iqzonertb.live,0.0,browse,1.2640001773834229,,False,,,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,mgid.com,2,1,0.0,0.0,cm.mgid.com,0.0,browse,0.9100000858306884,,True,"easylist,disconnect,ddg",MGID,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,mxptint.net,2,1,0.0,0.0,pmp.mxptint.net,0.0,browse,1.0939998626708984,,True,"easylist,disconnect,ddg",Valassis Digital,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,quantserve.com,2,1,0.0,0.0,cms.quantserve.com,0.0,browse,0.5149998664855957,,True,"easyprivacy,disconnect,ddg",Quantcast,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,simpli.fi,2,1,0.0,0.0,um.simpli.fi,0.0,browse,4.826000213623047,,True,"easyprivacy,disconnect,ddg",Simplifi Holdings,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,tapad.com,2,1,0.0,0.0,pixel.tapad.com,0.0,browse,0.0929999351501464,,True,"easyprivacy,disconnect,ddg",Tapad,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,tribalfusion.com,2,1,0.0,0.0,"a.tribalfusion.com,s.tribalfusion.com",0.0,browse,0.4619998931884765,,True,"easylist,disconnect,ddg",Exponential Interactive,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,yellowblue.io,2,1,0.0,0.0,cs.yellowblue.io,0.0,browse,5.216000080108643,,True,"easylist,disconnect,ddg",Unity (ironSource),third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,1rx.io,1,1,0.0,0.0,sync.1rx.io,0.0,browse,,,True,"easylist,disconnect",RhythmOne,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,a-mo.net,1,1,0.0,0.0,prebid.a-mo.net,0.0,browse,,,True,"easylist,disconnect,ddg",Monet Engine,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,acuityplatform.com,1,1,0.0,0.0,ums.acuityplatform.com,0.0,browse,,,True,"easylist,disconnect,ddg",AcuityAds,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,adentifi.com,1,1,0.0,0.0,rtb.adentifi.com,0.0,browse,,,True,"easylist,disconnect,ddg",AdTheorent,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,adtech.ink,1,1,0.0,0.0,sync.adtech.ink,0.0,browse,,,True,disconnect,adtech.ink,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,advolve.io,1,1,0.0,0.0,cm-mx.advolve.io,0.0,browse,,,True,disconnect,advolve.io,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,amazon-adsystem.com,1,1,0.0,0.0,s.amazon-adsystem.com,0.0,browse,,,True,"easylist,disconnect,ddg",Amazon.com,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,appier.net,1,1,0.0,0.0,gocm.c.appier.net,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Appier,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,blismedia.com,1,1,0.0,0.0,tr.blismedia.com,0.0,browse,,,True,"easylist,disconnect,ddg",Blis,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,company-target.com,1,1,0.0,0.0,s.company-target.com,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Demandbase,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,contextweb.com,1,1,0.0,0.0,bh.contextweb.com,0.0,browse,,,True,"easylist,disconnect,ddg",Pulsepoint,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,creativecdn.com,1,1,0.0,0.0,creativecdn.com,0.0,browse,,,True,"easylist,disconnect,ddg",RTB House,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,deepintent.com,1,1,0.0,0.0,match.deepintent.com,0.0,browse,,,True,"easylist,disconnect,ddg",DeepIntent,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,doubleclick.net,1,1,0.0,0.0,cm.g.doubleclick.net,0.0,browse,,,True,"easylist,disconnect,ddg",Google Ads (Google),third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,fwmrm.net,1,1,0.0,0.0,user-sync.fwmrm.net,0.0,browse,,,True,"easylist,disconnect,ddg",FreeWheel,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,gumgum.com,1,1,0.0,0.0,usersync.gumgum.com,0.0,browse,,,True,"easylist,disconnect,ddg",GumGum,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,ipredictive.com,1,1,0.0,0.0,sync.ipredictive.com,0.0,browse,,,True,"easylist,disconnect,ddg",Adelphic,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,krushmedia.com,1,1,0.0,0.0,cs.krushmedia.com,0.0,browse,,,True,"disconnect,ddg",krushmedia.com,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,loopme.me,1,1,0.0,0.0,csync.loopme.me,0.0,browse,,,True,"easylist,disconnect",Brightcom,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,loudecho.ai,1,1,0.0,0.0,cs.loudecho.ai,0.0,browse,,,False,,,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,mathtag.com,1,1,0.0,0.0,sync.mathtag.com,0.0,browse,,,True,"easyprivacy,disconnect,ddg",MediaMath,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,outbrain.com,1,1,0.0,0.0,b1sync.outbrain.com,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Outbrain,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,pacvue.com,1,1,0.0,0.0,prism-tracking.pacvue.com,0.0,browse,,,True,disconnect,Pacvue,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,poperblocker.com,1,1,0.0,0.0,poperblocker.com,0.0,install_idle,,,True,easylist,,first
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,rfihub.com,1,1,0.0,0.0,p.rfihub.com,0.0,browse,,,True,"easylist,disconnect,ddg",Zeta Global,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,rtb-oveeo.com,1,1,0.0,0.0,tracker.rtb-oveeo.com,0.0,browse,,,False,,rtb-oveeo.com,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,seedtag.com,1,1,0.0,0.0,s.seedtag.com,0.0,browse,,,True,"easylist,disconnect,ddg",SEEDTAG ADVERTISING,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,sitescout.com,1,1,0.0,0.0,pixel-sync.sitescout.com,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Centro,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,smartadserver.com,1,1,0.0,0.0,rtb-csync.smartadserver.com,0.0,browse,,,True,"easylist,disconnect,ddg",Smartadserver,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,stackadapt.com,1,1,0.0,0.0,sync.srv.stackadapt.com,0.0,browse,,,True,"easylist,disconnect,ddg",Collective Roll,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,tracookiepixel.xyz,1,1,0.0,0.0,tracookiepixel.xyz,0.0,browse,,,False,,tracookiepixel.xyz,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,turn.com,1,1,0.0,0.0,ad.turn.com,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Amobee,third
+bkkbcggnhapdmkeljlodobbkopceiche,adblock,native,youtube.com,1,1,0.0,0.0,www.youtube.com,0.0,browse,,,False,,Youtube (Google),third
+bmnlcjabgnpnenekpadlanbbkooimhnj,shopping,mitm,joinhoney.com,122,3,12491.0,3970711.0,"d.joinhoney.com,s.joinhoney.com,v.joinhoney.com,www.joinhoney.com",0.0,"browse,install_idle",0.175112247467041,3.757991581976076,False,,PayPal,first
+bmnlcjabgnpnenekpadlanbbkooimhnj,shopping,mitm,honey.io,60,3,0.0,1667613.0,cdn.honey.io,0.0,"browse,install_idle",7.709753036499023,1.8293653917318176,False,,,third
+bmnlcjabgnpnenekpadlanbbkooimhnj,shopping,native,joinhoney.com,27,1,0.0,0.0,"d.joinhoney.com,s.joinhoney.com,v.joinhoney.com,www.joinhoney.com",0.0,"browse,install_idle",0.1505000591278076,3.3140968608864063,False,,PayPal,first
+bmnlcjabgnpnenekpadlanbbkooimhnj,shopping,native,honey.io,15,1,0.0,0.0,cdn.honey.io,0.0,"browse,install_idle",2.0770000219345093,1.6822949265475722,False,,,third
+bmnlcjabgnpnenekpadlanbbkooimhnj,shopping,mitm,googleapis.com,3,3,6.0,312.0,www.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+bmnlcjabgnpnenekpadlanbbkooimhnj,shopping,native,googleapis.com,1,1,0.0,0.0,www.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,mitm,adblockplus.org,21,3,3237.0,141545.0,"abp.telemetry.adblockplus.org,easylist-downloads.adblockplus.org,welcome.adblockplus.org",0.0,install_idle,0.6380000114440918,0.8632183155856101,False,,,first
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,mitm,youtube.com,9,1,14031.0,64323.0,"www.youtube.com,youtube.com",0.0,browse,0.2049999237060547,0.8369784365780055,False,,Youtube (Google),third
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,native,adblockplus.org,7,1,0.0,0.0,"abp.telemetry.adblockplus.org,easylist-downloads.adblockplus.org,welcome.adblockplus.org",0.0,install_idle,0.5635000467300415,1.0203545352046042,False,,,first
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,mitm,googlevideo.com,5,1,1290.0,480247.0,"rr1---sn-nv0uixgo-5ual.googlevideo.com,rr5---sn-aigl6n6s.googlevideo.com",0.0,browse,0.3205000162124634,1.1508827961749473,False,,Youtube (Google),third
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,mitm,adsrvr.org,3,3,0.0,0.0,insight.adsrvr.org,0.0,browse,,,True,"easylist,disconnect,ddg",The Trade Desk,third
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,mitm,eyeo.com,3,3,1251.0,99.0,adblockplus.telemetry.eyeo.com,0.0,install_idle,,,False,,,first
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,mitm,gstatic.com,2,1,0.0,1937.0,www.gstatic.com,0.0,browse,0.001000165939331,,False,,Google,third
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,mitm,google.com,1,1,0.0,24569.0,www.google.com,0.0,browse,,,False,,Google,third
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,native,adsrvr.org,1,1,0.0,0.0,insight.adsrvr.org,0.0,browse,,,True,"easylist,disconnect,ddg",The Trade Desk,third
+cfhdojbkjhnklbpkdaibdccddilifddb,adblock,native,eyeo.com,1,1,0.0,0.0,adblockplus.telemetry.eyeo.com,0.0,install_idle,,,False,,,first
+chhjbpecpncaggjpdakmflnfcopglcmi,shopping,mitm,ecbsn.com,76,3,80537.0,827806.0,"api.engager.ecbsn.com,events.engager.ecbsn.com,ffconf.ecbsn.com,search.ecbsn.com",0.0,"browse,install_idle",0.2260000705718994,3.7935046196256095,False,,,third
+chhjbpecpncaggjpdakmflnfcopglcmi,shopping,mitm,rakuten.com,48,3,32802.0,2454432.0,"api.rakuten.com,static.rakuten.com,www.rakuten.com",0.0,"browse,install_idle",1.2839999198913574,2.1895559146996617,True,"disconnect,ddg",Rakuten,first
+chhjbpecpncaggjpdakmflnfcopglcmi,shopping,native,ecbsn.com,25,1,0.0,0.0,"api.engager.ecbsn.com,events.engager.ecbsn.com,ffconf.ecbsn.com,search.ecbsn.com",0.0,"browse,install_idle",0.1549999713897705,3.7854781740356263,False,,,third
+chhjbpecpncaggjpdakmflnfcopglcmi,shopping,native,rakuten.com,16,1,0.0,0.0,"api.rakuten.com,static.rakuten.com,www.rakuten.com",0.0,"browse,install_idle",2.058000087738037,2.2393395982520836,True,"disconnect,ddg",Rakuten,first
+chhjbpecpncaggjpdakmflnfcopglcmi,shopping,mitm,awswaf.com,6,1,23895.0,2474.0,d89e3aa58c21.ad4950fd.us-west-2.token.awswaf.com,0.0,"browse,post_idle",0.2260000705718994,2.1389394866553935,False,,Amazon.com,third
+cmedhionkhpnakcndndgjdbohmhepckk,adblock,mitm,adblock-for-youtube.com,6,3,0.0,17206.0,"api.adblock-for-youtube.com,get.adblock-for-youtube.com",0.0,install_idle,0.1809999942779541,0.1041802307783706,False,,,first
+cmedhionkhpnakcndndgjdbohmhepckk,adblock,native,adblock-for-youtube.com,2,1,0.0,0.0,"api.adblock-for-youtube.com,get.adblock-for-youtube.com",0.0,install_idle,0.1499998569488525,,False,,,first
+dhdgffkkebhmkfjojejmpbldmpobfkfo,productivity,mitm,tampermonkey.net,9,3,0.0,1896.0,"blacklist.tampermonkey.net,www.tampermonkey.net",0.0,"browse,install_idle",30.87099981307983,1.0601252816348747,False,,,first
+dhdgffkkebhmkfjojejmpbldmpobfkfo,productivity,native,tampermonkey.net,3,1,0.0,0.0,"blacklist.tampermonkey.net,www.tampermonkey.net",0.0,"browse,install_idle",30.352499961853027,,False,,,first
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,mitm,sider.ai,139,3,96533.0,2838833.0,"api1.sider.ai,api2.sider.ai,event.sider.ai,sider.ai",0.0,"browse,install_idle,post_idle",0.5297038555145264,2.3767659561938137,False,,,first
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,mitm,cloudflare.com,88,3,477395.0,11415444.0,"brunhild.challenges.cloudflare.com,challenges.cloudflare.com",0.0,"browse,post_idle",0.7670772075653076,3.5931466074557976,False,,Cloudflare,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,native,sider.ai,28,1,0.0,0.0,"api1.sider.ai,api2.sider.ai,event.sider.ai,sider.ai",0.0,"browse,install_idle,post_idle",0.439000129699707,2.100470727908064,False,,,first
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,mitm,youtube.com,20,3,0.0,3043969.0,www.youtube.com,0.0,browse,0.4155247211456299,1.297922206675172,False,,Youtube (Google),third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,mitm,sidercontent.com,18,3,0.0,5319.0,whatsnew-static.sidercontent.com,0.0,"browse,install_idle,post_idle",1.0,1.9332991688163463,False,,,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,mitm,bbc-reporting-api.app,12,3,2040.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2705340385437011,1.443314913159838,False,,,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,native,cloudflare.com,12,1,0.0,0.0,challenges.cloudflare.com,0.0,"browse,install_idle",1.309000015258789,2.114151250446163,False,,Cloudflare,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,native,sidercontent.com,4,1,0.0,0.0,whatsnew-static.sidercontent.com,0.0,"browse,install_idle",0.996999979019165,1.7237789846465326,False,,,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,mitm,gptshere.com,3,3,0.0,610.0,apidomain.gptshere.com,0.0,install_idle,,,False,,,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,native,bbc-reporting-api.app,2,1,0.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2549998760223388,,False,,,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,native,gptshere.com,1,1,0.0,0.0,apidomain.gptshere.com,0.0,install_idle,,,False,,,third
+difoiogjjojoaoomphldepapgpbgkhkb,productivity,native,youtube.com,1,1,0.0,0.0,www.youtube.com,0.0,browse,,,False,,Youtube (Google),third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,media-amazon.com,114,3,0.0,2581018.0,m.media-amazon.com,0.0,browse,0.001000165939331,2.022543530826873,False,,Amazon.com,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,media-amazon.com,38,1,0.0,0.0,m.media-amazon.com,0.0,browse,0.001000165939331,1.9800299656038265,False,,Amazon.com,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,bbci.co.uk,18,2,0.0,1208696.0,static.files.bbci.co.uk,0.0,browse,0.0009999275207519,2.4061600814970414,False,,,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,piano.io,18,3,0.0,199068.0,buy-eu.piano.io,0.0,browse,0.0009999275207519,1.4833708976206974,False,,Piano Software,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,google.com,9,3,0.0,47664.0,www.google.com,0.0,browse,0.0009999275207519,0.4898979485566356,False,,Google,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,wikipedia.org,9,3,0.0,1962.0,en.wikipedia.org,0.0,browse,0.0045000314712524,1.0304058639330804,False,,,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,darkreader.org,6,3,0.0,18504.0,darkreader.org,0.0,install_idle,0.1280000209808349,0.2915815193191803,False,,,first
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,wikimedia.org,6,3,0.0,1770.0,upload.wikimedia.org,0.0,browse,0.001000165939331,0.8660254037844388,False,,,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,piano.io,6,1,0.0,0.0,buy-eu.piano.io,0.0,browse,0.001000165939331,1.433278697312449,False,,Piano Software,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,dianomi.com,5,2,0.0,482.0,www.dianomi.com,0.0,browse,0.0039999485015869,1.7220081111425645,True,"easylist,disconnect",Dianomi,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,mitm,ebaystatic.com,3,3,0.0,433290.0,secureir.ebaystatic.com,0.0,browse,,,True,disconnect,eBay,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,dianomi.com,3,1,0.0,0.0,www.dianomi.com,0.0,browse,1.0745000839233398,,True,"easylist,disconnect",Dianomi,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,google.com,3,1,0.0,0.0,www.google.com,0.0,browse,0.0004999637603759,,False,,Google,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,wikipedia.org,3,1,0.0,0.0,en.wikipedia.org,0.0,browse,0.0045000314712524,,False,,,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,darkreader.org,2,1,0.0,0.0,darkreader.org,0.0,install_idle,0.1059999465942382,,False,,,first
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,wikimedia.org,2,1,0.0,0.0,upload.wikimedia.org,0.0,browse,0.0009999275207519,,False,,,third
+eimadpbcbfnmbkopoojfekhnkhdbieeh,productivity,native,ebaystatic.com,1,1,0.0,0.0,secureir.ebaystatic.com,0.0,browse,,,True,disconnect,eBay,third
+ekhagklcjbdpajgpjgmbionohlpdbjgc,notes_capture,mitm,zotero.org,45,3,0.0,320883.0,repo.zotero.org,0.0,"browse,install_idle",14.870000004768372,1.1766254072259037,False,,,first
+ekhagklcjbdpajgpjgmbionohlpdbjgc,notes_capture,native,zotero.org,15,1,0.0,0.0,repo.zotero.org,0.0,"browse,install_idle",15.148499965667725,1.1806902763132632,False,,,first
+ekhagklcjbdpajgpjgmbionohlpdbjgc,notes_capture,mitm,amazonaws.com,6,3,0.0,747204.0,zotero-repo.s3.amazonaws.com,0.0,install_idle,0.5959999561309814,1.311485243769995,False,,Amazon.com,third
+ekhagklcjbdpajgpjgmbionohlpdbjgc,notes_capture,native,amazonaws.com,2,1,0.0,0.0,zotero-repo.s3.amazonaws.com,0.0,install_idle,5.2809998989105225,,False,,Amazon.com,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,mitm,nextgenshopping.com,40,3,15713.0,247346.0,"c.nextgenshopping.com,eb.nextgenshopping.com",0.0,"browse,install_idle",2.0240001678466797,1.6910475982105395,False,,,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,mitm,avira.com,32,3,2294.0,55125.0,v2.auc.avira.com,0.0,"browse,post_idle",21.335000038146973,1.5222200080101111,False,,,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,mitm,windows.net,24,3,0.0,698456.0,"stcencenprodwus.blob.core.windows.net,stwleprodwus.blob.core.windows.net",0.0,"browse,install_idle",0.7820000648498535,1.6703642594508794,False,,Microsoft,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,native,nextgenshopping.com,13,1,0.0,0.0,"c.nextgenshopping.com,eb.nextgenshopping.com",0.0,"browse,install_idle",2.5790001153945923,1.7093363666230892,False,,,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,native,avira.com,10,1,0.0,0.0,v2.auc.avira.com,0.0,"browse,post_idle",21.300999879837036,1.729034652592203,False,,,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,native,windows.net,8,1,0.0,0.0,"stcencenprodwus.blob.core.windows.net,stwleprodwus.blob.core.windows.net",0.0,"browse,install_idle",1.005000114440918,1.7552484924346812,False,,Microsoft,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,mitm,couponfollow.com,3,3,0.0,348.0,eb.couponfollow.com,0.0,browse,,,False,,,third
+eofcbnmajmjmplflapaojjnihcjkigck,shopping,native,couponfollow.com,1,1,0.0,0.0,eb.couponfollow.com,0.0,browse,,,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,falais.com,42,3,3711.0,5965191.0,"analytics-toolbar.falais.com,analytics.falais.com,anti-phishing-protection.falais.com,api-pro.falais.com,authentication.falais.com,config-toolbar.falais.com",0.0,install_idle,0.064000129699707,1.8259035410408504,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,bing.com,39,3,7722.0,0.0,bat.bing.com,0.0,"browse,install_idle,post_idle",6.828837752342224,1.6147458415100524,True,"easyprivacy,disconnect,ddg",Microsoft,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,falais.com,14,1,0.0,0.0,"analytics-toolbar.falais.com,analytics.falais.com,anti-phishing-protection.falais.com,api-pro.falais.com,authentication.falais.com,config-toolbar.falais.com",0.0,install_idle,0.057999849319458,2.0758501761172243,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,urban-vpn.com,13,3,294.0,377.0,"authentication.urban-vpn.com,sgtm.urban-vpn.com,www.urban-vpn.com",0.0,install_idle,0.622499942779541,1.047913645938913,False,,,first
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,googlesyndication.com,12,3,0.0,0.0,pagead2.googlesyndication.com,0.0,"browse,install_idle",0.0429999828338623,1.98037641227289,True,"easylist,disconnect,ddg",Google Ads (Google),third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,bing.com,8,1,0.0,0.0,bat.bing.com,0.0,"browse,install_idle,post_idle",54.634000062942505,1.1569215501806789,True,"easyprivacy,disconnect,ddg",Microsoft,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,urban-vpn.com,5,1,0.0,0.0,"authentication.urban-vpn.com,sgtm.urban-vpn.com,www.urban-vpn.com",0.0,install_idle,0.3025000095367431,1.3824371453267326,False,,,first
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,adoric-om.com,3,3,0.0,6174.0,app.adoric-om.com,0.0,install_idle,,,True,"easyprivacy,disconnect",Adoric Technologies,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,alidns.com,3,3,0.0,666.0,dns.alidns.com,0.0,install_idle,,,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,cloudflare-dns.com,3,3,0.0,665.0,cloudflare-dns.com,0.0,install_idle,,,False,,Cloudflare,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,cookiebot.com,3,3,0.0,891.0,consentcdn.cookiebot.com,0.0,install_idle,,,True,disconnect,UserCentrics,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,dns.google,3,3,0.0,461.0,dns.google,0.0,install_idle,,,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,geosurf.io,3,3,0.0,717.0,geo.geosurf.io,0.0,install_idle,,,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,onesignal.com,3,3,0.0,219.0,api.onesignal.com,0.0,install_idle,,,True,"disconnect,ddg",OneSignal,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,dianomi.com,2,2,1650.0,0.0,www.dianomi.com,0.0,browse,,,True,"easylist,disconnect",Dianomi,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,mitm,yellowblue.io,1,1,0.0,0.0,cs.yellowblue.io,0.0,browse,,,True,"easylist,disconnect,ddg",Unity (ironSource),third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,adoric-om.com,1,1,0.0,0.0,app.adoric-om.com,0.0,install_idle,,,True,"easyprivacy,disconnect",Adoric Technologies,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,alidns.com,1,1,0.0,0.0,dns.alidns.com,0.0,install_idle,,,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,cloudflare-dns.com,1,1,0.0,0.0,cloudflare-dns.com,0.0,install_idle,,,False,,Cloudflare,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,cookiebot.com,1,1,0.0,0.0,consentcdn.cookiebot.com,0.0,install_idle,,,True,disconnect,UserCentrics,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,dns.google,1,1,0.0,0.0,dns.google,0.0,install_idle,,,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,geosurf.io,1,1,0.0,0.0,geo.geosurf.io,0.0,install_idle,,,False,,,third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,googlesyndication.com,1,1,0.0,0.0,pagead2.googlesyndication.com,0.0,install_idle,,,True,"easylist,disconnect,ddg",Google Ads (Google),third
+eppiocemhmnlbhjplcgkofciiegomcon,privacy_vpn,native,onesignal.com,1,1,0.0,0.0,api.onesignal.com,0.0,install_idle,,,True,"disconnect,ddg",OneSignal,third
+fihnjjcciajhdojfnbdddfaoknhalnja,privacy_vpn,mitm,avcdn.net,3,3,789.0,54.0,analytics.avcdn.net,0.0,install_idle,,,False,,,third
+fihnjjcciajhdojfnbdddfaoknhalnja,privacy_vpn,native,avcdn.net,1,1,0.0,0.0,analytics.avcdn.net,0.0,install_idle,,,False,,,third
+gebbhagfogifgggkldgodflihgfeippi,productivity,mitm,returnyoutubedislikeapi.com,22,3,0.0,4061.0,returnyoutubedislikeapi.com,0.0,browse,0.5789999961853027,1.669717436447306,False,,,third
+gebbhagfogifgggkldgodflihgfeippi,productivity,mitm,amazon.com,12,1,0.0,258.0,sponsored-ads.amazon.com,0.0,browse,0.0109999179840087,1.4373173300386204,False,,Amazon.com,third
+gebbhagfogifgggkldgodflihgfeippi,productivity,native,amazon.com,6,1,0.0,0.0,sponsored-ads.amazon.com,0.0,browse,0.2130000591278076,1.737540159714385,False,,Amazon.com,third
+gebbhagfogifgggkldgodflihgfeippi,productivity,native,returnyoutubedislikeapi.com,3,1,0.0,0.0,returnyoutubedislikeapi.com,0.0,browse,0.7599999904632568,,False,,,third
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,mitm,googleapis.com,6,3,0.0,5994.0,fonts.googleapis.com,0.0,install_idle,0.0019998550415039,0.3464101615137754,False,,Google Ads (Google),third
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,mitm,protected.net,6,3,738.0,4680.0,totaladblock.protected.net,0.0,install_idle,1.194999933242798,0.0050208558066373,False,,,third
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,mitm,gstatic.com,3,3,0.0,129408.0,fonts.gstatic.com,0.0,browse,,,False,,Google,third
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,mitm,totaladblock.com,3,3,0.0,4686.0,www.totaladblock.com,0.0,install_idle,,,True,easylist,,first
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,native,googleapis.com,2,1,0.0,0.0,fonts.googleapis.com,0.0,install_idle,0.0009999275207519,,False,,Google Ads (Google),third
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,native,protected.net,2,1,0.0,0.0,totaladblock.protected.net,0.0,install_idle,1.192000150680542,,False,,,third
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,native,gstatic.com,1,1,0.0,0.0,fonts.gstatic.com,0.0,browse,,,False,,Google,third
+gekdekpbfehejjiecgonmgmepbdnaggp,adblock,native,totaladblock.com,1,1,0.0,0.0,www.totaladblock.com,0.0,install_idle,,,True,easylist,,first
+ghnomdcacenbmilgjigehppbamfndblo,shopping,mitm,camelcamelcamel.com,3,3,0.0,11239.0,camelcamelcamel.com,0.0,install_idle,,,False,,,first
+ghnomdcacenbmilgjigehppbamfndblo,shopping,mitm,cloudflare.com,2,1,0.0,0.0,challenges.cloudflare.com,0.0,install_idle,0.0071756839752197,,False,,Cloudflare,third
+ghnomdcacenbmilgjigehppbamfndblo,shopping,native,camelcamelcamel.com,1,1,0.0,0.0,camelcamelcamel.com,0.0,install_idle,,,False,,,first
+ghnomdcacenbmilgjigehppbamfndblo,shopping,native,cloudflare.com,1,1,0.0,0.0,challenges.cloudflare.com,0.0,browse,,,False,,Cloudflare,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,adblockplus.org,12,3,0.0,139584.0,easylist-downloads.adblockplus.org,0.0,install_idle,1.4250001907348633,0.8180856787384672,False,,,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,getadblock.com,12,3,3639.0,1449.0,"adblock.telemetry.getadblock.com,getadblock.com,ping.getadblock.com",0.0,install_idle,2.5789999961853027,0.7556787515510693,False,,Freshworks,first
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,googlevideo.com,11,1,1292.0,480247.0,"rr1---sn-5hne6nzk.googlevideo.com,rr1---sn-nv0uixgo-5ual.googlevideo.com,rr2---sn-aigl6nze.googlevideo.com",0.0,browse,0.0830000638961792,1.6977568866534756,False,,Youtube (Google),third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,youtube.com,9,1,14027.0,64303.0,"www.youtube.com,youtube.com",0.0,browse,0.2124999761581421,0.7900890580493926,False,,Youtube (Google),third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,eyeo.com,5,3,6081.0,165.0,adblock.telemetry.eyeo.com,0.0,"browse,install_idle",121.09099996089935,,False,,,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,native,adblockplus.org,4,1,0.0,0.0,easylist-downloads.adblockplus.org,0.0,install_idle,1.3799998760223389,0.9239114039573548,False,,,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,native,getadblock.com,4,1,0.0,0.0,"adblock.telemetry.getadblock.com,getadblock.com,ping.getadblock.com",0.0,install_idle,2.630000114440918,0.8708342071408954,False,,Freshworks,first
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,adsrvr.org,3,3,0.0,0.0,insight.adsrvr.org,0.0,browse,,,True,"easylist,disconnect,ddg",The Trade Desk,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,gstatic.com,2,1,0.0,1937.0,www.gstatic.com,0.0,browse,0.0,,False,,Google,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,mitm,google.com,1,1,0.0,24569.0,www.google.com,0.0,browse,,,False,,Google,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,native,adsrvr.org,1,1,0.0,0.0,insight.adsrvr.org,0.0,browse,,,True,"easylist,disconnect,ddg",The Trade Desk,third
+gighmmpiobklfepjocnamgkkbiglidom,adblock,native,eyeo.com,1,1,0.0,0.0,adblock.telemetry.eyeo.com,0.0,install_idle,,,False,,,third
+gkojfkhlekighikafcpjkiklfbnlmeio,privacy_vpn,mitm,hola.org,115,3,60453.0,538727.0,"client-cdn4.hola.org,client.hola.org,hola.org,perr.hola.org,zagent2023.hola.org,zagent2659.hola.org,zagent2689.hola.org",0.0,"browse,install_idle,post_idle",0.0180001258850097,4.747840781935455,True,easyprivacy,,first
+gkojfkhlekighikafcpjkiklfbnlmeio,privacy_vpn,native,hola.org,36,1,0.0,0.0,"client-cdn4.hola.org,client.hola.org,hola.org,perr.hola.org,zagent1610.hola.org",0.0,"browse,install_idle",0.0169999599456787,4.30567350147601,True,easyprivacy,,first
+gojbdfnpnhogfdgjbigejoaolejmgdhk,notes_capture,mitm,microsoft.com,9,3,23930.0,0.0,"browser.events.data.microsoft.com,support.microsoft.com",0.0,"install_idle,post_idle",190.48199999332428,1.0396676680033965,False,,Microsoft,first
+gojbdfnpnhogfdgjbigejoaolejmgdhk,notes_capture,mitm,onenote.com,3,3,0.0,40647.0,www.onenote.com,0.0,install_idle,,,False,,Microsoft,first
+gojbdfnpnhogfdgjbigejoaolejmgdhk,notes_capture,native,microsoft.com,1,1,0.0,0.0,support.microsoft.com,0.0,install_idle,,,False,,Microsoft,first
+gojbdfnpnhogfdgjbigejoaolejmgdhk,notes_capture,native,onenote.com,1,1,0.0,0.0,www.onenote.com,0.0,install_idle,,,False,,Microsoft,first
+gomekmidlodglbbmalcneegieacbdmki,privacy_vpn,mitm,avast.com,43,3,3454.0,2582.0,"analytics.ff.avast.com,urlite.ff.avast.com,www.avast.com",0.0,"browse,install_idle",25.04449999332428,0.6909469613646109,False,,,first
+gomekmidlodglbbmalcneegieacbdmki,privacy_vpn,native,avast.com,14,1,0.0,0.0,"analytics.ff.avast.com,urlite.ff.avast.com,www.avast.com",0.0,"browse,install_idle",25.003000020980835,0.6806993428782325,False,,,first
+gomekmidlodglbbmalcneegieacbdmki,privacy_vpn,mitm,avcdn.net,3,3,0.0,8397.0,s-install.avcdn.net,0.0,install_idle,,,False,,,third
+gomekmidlodglbbmalcneegieacbdmki,privacy_vpn,native,avcdn.net,1,1,0.0,0.0,s-install.avcdn.net,0.0,install_idle,,,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,bbci.co.uk,78,3,0.0,1078662.0,"emp.bbci.co.uk,mybbc-analytics.files.bbci.co.uk,static.bbci.co.uk,static.files.bbci.co.uk",0.0,browse,0.0009999275207519,3.031598769579154,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,media-amazon.com,57,3,0.0,2932117.0,m.media-amazon.com,0.0,browse,0.0040000677108764,2.840336039908677,False,,Amazon.com,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,youtube.com,57,3,0.0,9593651.0,www.youtube.com,0.0,browse,0.002000093460083,2.2681540479871076,False,,Youtube (Google),third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,wappalyzer.com,30,3,0.0,912120.0,www.wappalyzer.com,0.0,install_idle,0.0,2.0307012961585116,False,,,first
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,bbci.co.uk,22,1,0.0,0.0,"emp.bbci.co.uk,static.bbci.co.uk,static.files.bbci.co.uk",0.0,browse,0.0039999485015869,2.9333266060741687,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,wikipedia.org,21,3,0.0,863394.0,en.wikipedia.org,0.0,browse,0.0019999742507934,2.315663527656549,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,media-amazon.com,19,1,0.0,0.0,m.media-amazon.com,0.0,browse,0.0009999275207519,2.6949375645970464,False,,Amazon.com,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,youtube.com,19,1,0.0,0.0,www.youtube.com,0.0,browse,0.0064998865127563,2.165477471526939,False,,Youtube (Google),third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,bbc.com,14,3,0.0,266017.0,gn-web-assets.api.bbc.com,0.0,browse,1.7409999370574951,1.0416450567426534,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,the-ozone-project.com,11,3,0.0,416533.0,prebid.the-ozone-project.com,0.0,browse,0.0035001039505004,2.5266883038185055,True,"easylist,disconnect,ddg",The Ozone Project,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,wappalyzer.com,10,1,0.0,0.0,www.wappalyzer.com,0.0,install_idle,0.001000165939331,2.1084356409441187,False,,,first
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,doubleclick.net,9,3,0.0,776749.0,"securepubads.g.doubleclick.net,static.doubleclick.net",0.0,browse,28.38349997997284,1.04576081273227,True,"easylist,disconnect,ddg",Google Ads (Google),third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,googletagmanager.com,8,3,0.0,1266529.0,www.googletagmanager.com,0.0,"browse,install_idle",0.11899995803833,1.3679454689023094,True,"easyprivacy,ddg",Google Ads (Google),third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,wikipedia.org,7,1,0.0,0.0,en.wikipedia.org,0.0,browse,0.0019999742507934,1.8240997357453077,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,cxense.com,6,3,0.0,37497.0,cdn.cxense.com,0.0,browse,0.0039999485015869,0.3524864275955028,True,"easyprivacy,disconnect,ddg",Piano Software,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,dotmetrics.net,6,3,0.0,106998.0,uk-script.dotmetrics.net,0.0,browse,0.0050001144409179,0.2886866061175089,True,"easyprivacy,disconnect",Dotmetrics,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,gstatic.com,6,3,0.0,46488.0,www.gstatic.com,0.0,browse,0.2070000171661377,0.8823883302107993,False,,Google,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,stripe.com,6,3,0.0,819592.0,js.stripe.com,0.0,install_idle,5.723999977111816,0.0094836557844473,False,,Stripe,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,amazon-adsystem.com,5,3,0.0,290650.0,"c.amazon-adsystem.com,config.aps.amazon-adsystem.com",0.0,browse,1.9100000858306885,,True,"easylist,disconnect,ddg",Amazon.com,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,privacy-mgmt.com,4,2,0.0,153461.0,cdn.privacy-mgmt.com,0.0,browse,0.0009999275207519,,True,disconnect,Didomi,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,chartbeat.com,3,3,0.0,50916.0,static.chartbeat.com,0.0,browse,,,True,"easyprivacy,ddg",Chartbeat,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,cloudfront.net,3,3,0.0,153138.0,d2lbyuknrhysf9.cloudfront.net,0.0,browse,,,False,,Amazon.com,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,doubleverify.com,3,3,0.0,102591.0,pub.doubleverify.com,0.0,browse,,,True,"easylist,disconnect,ddg",DoubleVerify,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,google.com,3,3,0.0,73980.0,www.google.com,0.0,browse,,,False,,Google,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,optimizely.com,3,3,0.0,318525.0,cdn.optimizely.com,0.0,browse,,,True,ddg,Optimizely,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,permutive.app,3,3,0.0,531192.0,cdn.permutive.app,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Permutive,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,ssl-images-amazon.com,3,3,0.0,9586.0,images-na.ssl-images-amazon.com,0.0,browse,,,True,disconnect,Amazon.com,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,tinypass.com,3,3,0.0,437734.0,cdn.tinypass.com,0.0,browse,,,False,,Piano Software,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,webcontentassessor.com,3,3,0.0,468294.0,scripts.webcontentassessor.com,0.0,browse,,,True,"easylist,disconnect,ddg",The Media Trust,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,wikimedia.org,3,3,0.0,627.0,auth.wikimedia.org,0.0,browse,,,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,googletagmanager.com,2,1,0.0,0.0,www.googletagmanager.com,0.0,install_idle,0.1080000400543212,,True,"easyprivacy,ddg",Google Ads (Google),third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,gstatic.com,2,1,0.0,0.0,www.gstatic.com,0.0,browse,0.002000093460083,,False,,Google,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,stripe.com,2,1,0.0,0.0,js.stripe.com,0.0,install_idle,5.562000036239624,,False,,Stripe,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,mitm,google-analytics.com,1,1,0.0,0.0,www.google-analytics.com,0.0,post_idle,,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,bbc.com,1,1,0.0,0.0,gn-web-assets.api.bbc.com,0.0,browse,,,False,,,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,cloudfront.net,1,1,0.0,0.0,d2lbyuknrhysf9.cloudfront.net,0.0,browse,,,False,,Amazon.com,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,doubleclick.net,1,1,0.0,0.0,static.doubleclick.net,0.0,browse,,,True,"easylist,disconnect,ddg",Google Ads (Google),third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,google.com,1,1,0.0,0.0,www.google.com,0.0,browse,,,False,,Google,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,privacy-mgmt.com,1,1,0.0,0.0,cdn.privacy-mgmt.com,0.0,browse,,,True,disconnect,Didomi,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,ssl-images-amazon.com,1,1,0.0,0.0,images-na.ssl-images-amazon.com,0.0,browse,,,True,disconnect,Amazon.com,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,tinypass.com,1,1,0.0,0.0,cdn.tinypass.com,0.0,browse,,,False,,Piano Software,third
+gppongmhjkpfnbhagpmjfkannfbllamg,productivity,native,wikimedia.org,1,1,0.0,0.0,auth.wikimedia.org,0.0,browse,,,False,,,third
+hdokiejnpimakedhajhdlcegeplioahd,productivity,mitm,bbc-reporting-api.app,8,3,2041.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2863383293151855,1.7613721221247949,False,,,third
+hdokiejnpimakedhajhdlcegeplioahd,productivity,native,bbc-reporting-api.app,2,1,0.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2309999465942382,,False,,,third
+hnmpcagpplmpfojmgmnngilcnanddlhb,privacy_vpn,mitm,windscribe.com,3,3,0.0,768.0,api.windscribe.com,0.0,install_idle,,,False,,,first
+hnmpcagpplmpfojmgmnngilcnanddlhb,privacy_vpn,native,windscribe.com,1,1,0.0,0.0,api.windscribe.com,0.0,install_idle,,,False,,,first
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,mitm,similarweb.com,6,3,57.0,733875.0,"rank.similarweb.com,www.similarweb.com",0.0,"browse,install_idle",60.460999965667725,0.0002599684670187,False,,,first
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,native,googlesyndication.com,6,1,0.0,0.0,pagead2.googlesyndication.com,0.0,browse,0.0269999504089355,1.993366495919638,True,"easylist,disconnect,ddg",Google Ads (Google),third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,mitm,amazonaws.com,3,3,0.0,426.0,sw-extension.s3.amazonaws.com,0.0,install_idle,,,False,,Amazon.com,third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,mitm,mixpanel.com,3,3,636.0,3.0,api.mixpanel.com,0.0,install_idle,,,True,"easyprivacy,disconnect",Mixpanel,third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,native,doubleclick.net,3,1,0.0,0.0,securepubads.g.doubleclick.net,0.0,browse,0.5709999799728394,,True,"easylist,disconnect,ddg",Google Ads (Google),third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,mitm,pubmatic.com,2,1,0.0,44.0,ut.pubmatic.com,0.0,browse,2.625,,True,"easylist,disconnect,ddg",PubMatic,third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,native,similarweb.com,2,1,0.0,0.0,"rank.similarweb.com,www.similarweb.com",0.0,"browse,install_idle",60.46599984169006,,False,,,first
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,native,amazonaws.com,1,1,0.0,0.0,sw-extension.s3.amazonaws.com,0.0,install_idle,,,False,,Amazon.com,third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,native,dianomi.com,1,1,0.0,0.0,www.dianomi.com,0.0,browse,,,True,"easylist,disconnect",Dianomi,third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,native,mixpanel.com,1,1,0.0,0.0,api.mixpanel.com,0.0,install_idle,,,True,"easyprivacy,disconnect",Mixpanel,third
+hoklmmgfnpapgjgcpechhaamimifchmp,shopping,native,pubmatic.com,1,1,0.0,0.0,ut.pubmatic.com,0.0,browse,,,True,"easylist,disconnect,ddg",PubMatic,third
+iidnbdjijdkbmajdffnidomddglmieko,productivity,mitm,quillbot.com,111,3,68394.0,2407622.0,"quillbot.com,stream.quillbot.com",0.0,"browse,install_idle,startup",0.3396316766738891,3.6034003647281097,False,,,first
+iidnbdjijdkbmajdffnidomddglmieko,productivity,mitm,cloudflare.com,86,3,570825.0,11576576.0,"brunhild.challenges.cloudflare.com,challenges.cloudflare.com",0.0,"browse,install_idle",0.6842823028564453,3.603466621500624,False,,Cloudflare,third
+iidnbdjijdkbmajdffnidomddglmieko,productivity,native,quillbot.com,24,1,0.0,0.0,"quillbot.com,stream.quillbot.com",0.0,"browse,install_idle",0.0720000267028808,3.142415433653226,False,,,first
+iidnbdjijdkbmajdffnidomddglmieko,productivity,mitm,amplitude.com,15,3,14733.0,1761.0,"api2.amplitude.com,sr-client-cfg.amplitude.com",0.0,"browse,install_idle",6.328862905502319,1.3859192760389958,True,"easyprivacy,disconnect,ddg",Amplitude,third
+iidnbdjijdkbmajdffnidomddglmieko,productivity,native,cloudflare.com,13,1,0.0,0.0,challenges.cloudflare.com,0.0,"browse,install_idle",0.6765000820159912,2.2556058139605013,False,,Cloudflare,third
+iidnbdjijdkbmajdffnidomddglmieko,productivity,native,amplitude.com,4,1,0.0,0.0,"api2.amplitude.com,sr-client-cfg.amplitude.com",0.0,"browse,install_idle",5.555999994277954,1.456429634669967,True,"easyprivacy,disconnect,ddg",Amplitude,third
+jeoacafpbcihiomhlakheieifhpjdfeo,adblock,mitm,githubusercontent.com,6,3,0.0,381588.0,raw.githubusercontent.com,0.0,install_idle,0.0,,False,,,third
+jeoacafpbcihiomhlakheieifhpjdfeo,adblock,mitm,disconnect.me,3,3,0.0,0.0,disconnect.me,0.0,install_idle,,,False,,,first
+jeoacafpbcihiomhlakheieifhpjdfeo,adblock,native,githubusercontent.com,2,1,0.0,0.0,raw.githubusercontent.com,0.0,install_idle,0.0,,False,,,third
+jeoacafpbcihiomhlakheieifhpjdfeo,adblock,native,disconnect.me,1,1,0.0,0.0,disconnect.me,0.0,install_idle,,,False,,,first
+jjfblogammkiefalfpafidabbnamoknm,shopping,mitm,retailmenot.com,95,3,125434.0,5350438.0,"dealfinder.retailmenot.com,sp.retailmenot.com",0.0,"browse,install_idle",0.4665000438690185,1.5022311854942485,False,,,first
+jjfblogammkiefalfpafidabbnamoknm,shopping,mitm,ziffmedia.app,43,3,0.0,4056.0,matte.ziffmedia.app,0.0,"browse,install_idle",25.093000054359436,0.7045692819142759,False,,,third
+jjfblogammkiefalfpafidabbnamoknm,shopping,native,retailmenot.com,39,1,0.0,0.0,"dealfinder.retailmenot.com,sp.retailmenot.com,www.retailmenot.com",0.0,"browse,install_idle",0.2734999656677246,1.711375547072293,False,,,first
+jjfblogammkiefalfpafidabbnamoknm,shopping,native,ziffmedia.app,14,1,0.0,0.0,matte.ziffmedia.app,0.0,"browse,install_idle",25.06500005722046,0.7005606154771841,False,,,third
+jjfblogammkiefalfpafidabbnamoknm,shopping,mitm,typekit.net,12,3,0.0,368088.0,use.typekit.net,0.0,browse,0.0009999275207519,1.499968259113152,False,,Adobe,third
+jjfblogammkiefalfpafidabbnamoknm,shopping,native,typekit.net,7,1,0.0,0.0,use.typekit.net,0.0,"browse,install_idle",0.0004999637603759,1.6942387659539837,False,,Adobe,third
+jjfblogammkiefalfpafidabbnamoknm,shopping,mitm,cloudflare.com,2,1,0.0,0.0,challenges.cloudflare.com,0.0,browse,0.0083630084991455,,False,,Cloudflare,third
+jjfblogammkiefalfpafidabbnamoknm,shopping,native,cloudflare.com,1,1,0.0,0.0,challenges.cloudflare.com,0.0,install_idle,,,False,,Cloudflare,third
+jplgfhpmjnbigmhklmmbgecoobifkmpa,privacy_vpn,mitm,proton.me,3,3,0.0,291.0,account.proton.me,0.0,install_idle,,,False,,,third
+jplgfhpmjnbigmhklmmbgecoobifkmpa,privacy_vpn,native,proton.me,2,1,0.0,0.0,account.proton.me,0.0,"browse,install_idle",291.1180000305176,,False,,,third
+kbfnbcaeplbcioakkpcpgfkobkghlhen,productivity,mitm,grammarly.com,77,3,112846.0,265673.0,"auth.grammarly.com,capi.grammarly.com,config.extension.grammarly.com,gateway.grammarly.com,gnar.grammarly.com,in.grammarly.com,www.grammarly.com",0.0,"browse,install_idle",0.0920000076293945,3.373510447314387,True,easyprivacy,,first
+kbfnbcaeplbcioakkpcpgfkobkghlhen,productivity,mitm,grammarly.io,68,3,128378.0,189.0,"extension.femetrics.grammarly.io,f-log-extension.grammarly.io,f-log.grammarly.io",0.0,"browse,install_idle,post_idle",0.1289999485015869,2.0842770254387935,True,easyprivacy,,third
+kbfnbcaeplbcioakkpcpgfkobkghlhen,productivity,native,grammarly.com,24,1,0.0,0.0,"auth.grammarly.com,capi.grammarly.com,config.extension.grammarly.com,gateway.grammarly.com,gnar.grammarly.com,in.grammarly.com,www.grammarly.com",0.0,"browse,install_idle",0.1200001239776611,3.3006324137988745,True,easyprivacy,,first
+kbfnbcaeplbcioakkpcpgfkobkghlhen,productivity,native,grammarly.io,21,1,0.0,0.0,"extension.femetrics.grammarly.io,f-log-extension.grammarly.io,f-log.grammarly.io",0.0,"browse,install_idle,post_idle",0.0835000276565551,2.5712618407105245,True,easyprivacy,,third
+kbfnbcaeplbcioakkpcpgfkobkghlhen,productivity,mitm,google.com,2,2,0.0,0.0,analytics.google.com,0.0,post_idle,,,True,"easyprivacy,disconnect",Google,third
+kbfnbcaeplbcioakkpcpgfkobkghlhen,productivity,mitm,gstatic.com,1,1,0.0,45712.0,fonts.gstatic.com,0.0,browse,,,False,,Google,third
+laookkfknpbbblfpciffpaejjkokdgca,productivity,mitm,momentumdash.com,31,3,81.0,42285.0,"api.momentumdash.com,www.momentumdash.com",0.0,"install_idle,post_idle",0.0780000686645507,3.4741867908098647,False,,,first
+laookkfknpbbblfpciffpaejjkokdgca,productivity,native,momentumdash.com,5,1,0.0,0.0,"api.momentumdash.com,www.momentumdash.com",0.0,install_idle,0.1034998893737793,0.4872505550761677,False,,,first
+laookkfknpbbblfpciffpaejjkokdgca,productivity,mitm,posthog.com,3,3,0.0,1047.0,us-assets.i.posthog.com,0.0,install_idle,,,True,"disconnect,ddg",posthog.com,third
+laookkfknpbbblfpciffpaejjkokdgca,productivity,native,posthog.com,1,1,0.0,0.0,us-assets.i.posthog.com,0.0,install_idle,,,True,"disconnect,ddg",posthog.com,third
+ldgfbffkinooeloadekpmfoklnobpien,notes_capture,mitm,raindrop.io,3,3,0.0,204.0,api.raindrop.io,0.0,install_idle,,,False,,,first
+ldgfbffkinooeloadekpmfoklnobpien,notes_capture,native,raindrop.io,1,1,0.0,0.0,api.raindrop.io,0.0,install_idle,,,False,,,first
+lgblnfidahcdcjddiepkckcfdhpknnjh,adblock,mitm,standsapp.org,108,3,10836.0,63810.0,"prod.standsapp.org,static.standsapp.org,thepromise-event.standsapp.org,www.standsapp.org",0.0,"browse,install_idle",0.3159999847412109,5.645316581374862,False,,,first
+lgblnfidahcdcjddiepkckcfdhpknnjh,adblock,native,standsapp.org,36,1,0.0,0.0,"prod.standsapp.org,static.standsapp.org,thepromise-event.standsapp.org,www.standsapp.org",0.0,"browse,install_idle",0.3100001811981201,5.702585895141743,False,,,first
+lgblnfidahcdcjddiepkckcfdhpknnjh,adblock,mitm,google.com,1,1,0.0,0.0,analytics.google.com,0.0,post_idle,,,True,"easyprivacy,disconnect",Google,third
+liecbddmkiiihnedobmlmillhodjkdmb,notes_capture,mitm,loom.com,36,3,0.0,511572.0,"cdn.loom.com,www.loom.com",0.0,install_idle,0.0,2.456365564529072,False,,,first
+liecbddmkiiihnedobmlmillhodjkdmb,notes_capture,mitm,atlassian.com,15,3,53857.0,168.0,"as.atlassian.com,web-security-reports.services.atlassian.com",0.0,"browse,install_idle",2.809499979019165,1.5849143120375997,True,disconnect,Atlassian,third
+liecbddmkiiihnedobmlmillhodjkdmb,notes_capture,native,loom.com,12,1,0.0,0.0,"cdn.loom.com,www.loom.com",0.0,install_idle,0.0,2.546496890239722,False,,,first
+liecbddmkiiihnedobmlmillhodjkdmb,notes_capture,native,atlassian.com,5,1,0.0,0.0,"as.atlassian.com,web-security-reports.services.atlassian.com",0.0,"browse,install_idle",2.853999972343445,1.7517414280458812,True,disconnect,Atlassian,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,antpeak.com,18,3,867.0,53485.0,antpeak.com,0.0,install_idle,0.0079998970031738,1.2618875352782923,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,google-analytics.com,6,3,4440.0,0.0,www.google-analytics.com,0.0,install_idle,0.1700000762939453,0.0506223452250832,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,antpeak.com,6,1,0.0,0.0,antpeak.com,0.0,install_idle,0.0060000419616699,1.354850063214222,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,1.1.1.1,3,3,0.0,771.0,1.1.1.1,0.0,install_idle,,,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,amazonaws.com,3,3,0.0,1476.0,s3-oregon-1.s3-us-west-2.amazonaws.com,0.0,install_idle,,,False,,Amazon.com,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,appsflyer.com,3,3,0.0,6.0,engagements.appsflyer.com,0.0,install_idle,,,True,disconnect,AppsFlyer,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,proigor.com,3,3,0.0,1263.0,proigor.com,0.0,install_idle,,,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,split-tool.com,3,3,645.0,468.0,split-tool.com,0.0,install_idle,,,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,mitm,zorvian.com,3,3,0.0,48.0,zorvian.com,0.0,install_idle,,,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,google-analytics.com,2,1,0.0,0.0,www.google-analytics.com,0.0,install_idle,0.1549999713897705,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,1.1.1.1,1,1,0.0,0.0,1.1.1.1,0.0,install_idle,,,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,amazonaws.com,1,1,0.0,0.0,s3-oregon-1.s3-us-west-2.amazonaws.com,0.0,install_idle,,,False,,Amazon.com,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,appsflyer.com,1,1,0.0,0.0,engagements.appsflyer.com,0.0,install_idle,,,True,disconnect,AppsFlyer,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,proigor.com,1,1,0.0,0.0,proigor.com,0.0,install_idle,,,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,split-tool.com,1,1,0.0,0.0,split-tool.com,0.0,install_idle,,,False,,,third
+majdfhpaihoncoakbjgbdhglocklcgno,privacy_vpn,native,zorvian.com,1,1,0.0,0.0,zorvian.com,0.0,install_idle,,,False,,,third
+mcbpblocgmgfnpjjppndjkmgjaogfceg,notes_capture,mitm,getfireshot.com,3,3,0.0,39699.0,getfireshot.com,0.0,install_idle,,,False,,,first
+mcbpblocgmgfnpjjppndjkmgjaogfceg,notes_capture,mitm,google-analytics.com,3,3,0.0,0.0,www.google-analytics.com,0.0,post_idle,,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+mcbpblocgmgfnpjjppndjkmgjaogfceg,notes_capture,native,getfireshot.com,1,1,0.0,0.0,getfireshot.com,0.0,install_idle,,,False,,,first
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,mitm,githubusercontent.com,621,3,0.0,506187.0,raw.githubusercontent.com,0.0,browse,0.0,10.714868365596946,False,,,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,native,githubusercontent.com,207,1,0.0,0.0,raw.githubusercontent.com,0.0,browse,0.0,10.169250868225602,False,,,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,mitm,media-amazon.com,51,3,0.0,1275315.0,m.media-amazon.com,0.0,browse,0.0009999275207519,2.760482074264819,False,,Amazon.com,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,mitm,bbci.co.uk,27,3,0.0,1813044.0,static.files.bbci.co.uk,0.0,browse,0.0009999275207519,2.5376242333509627,False,,,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,native,media-amazon.com,17,1,0.0,0.0,m.media-amazon.com,0.0,browse,0.0,2.945244218823294,False,,Amazon.com,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,native,bbci.co.uk,9,1,0.0,0.0,static.files.bbci.co.uk,0.0,browse,0.0009999275207519,2.4547921587012476,False,,,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,mitm,ebaystatic.com,3,3,0.0,433290.0,secureir.ebaystatic.com,0.0,browse,,,True,disconnect,eBay,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,mitm,gstatic.com,3,3,0.0,137136.0,fonts.gstatic.com,0.0,browse,,,False,,Google,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,native,ebaystatic.com,1,1,0.0,0.0,secureir.ebaystatic.com,0.0,browse,,,True,disconnect,eBay,third
+mdjildafknihdffpkfmmpnpoiajfjnjd,privacy_vpn,native,gstatic.com,1,1,0.0,0.0,fonts.gstatic.com,0.0,browse,,,False,,Google,third
+mfidniedemcgceagapgdekdbmanojomk,shopping,mitm,coupert.com,120,3,21006.0,3783528.0,"api-01.coupert.com,api-02.coupert.com,api-03.coupert.com,api-04.coupert.com,pcp.coupert.com,www.coupert.com",0.0,"browse,install_idle",0.1019999980926513,2.5949302492770814,True,easyprivacy,,first
+mfidniedemcgceagapgdekdbmanojomk,shopping,mitm,coupertsh.com,60,3,0.0,804583.0,sjc.coupertsh.com,0.0,"browse,install_idle",0.0069999694824218,2.1000945113648464,False,,,third
+mfidniedemcgceagapgdekdbmanojomk,shopping,mitm,coupert.io,55,3,52574.0,3192.0,l.coupert.io,0.0,"browse,install_idle",0.0069999694824218,2.1458412263990914,False,,,third
+mfidniedemcgceagapgdekdbmanojomk,shopping,mitm,bing.com,45,3,1706.0,0.0,bat.bing.com,0.0,post_idle,0.0,4.175610899815715,True,"easyprivacy,disconnect,ddg",Microsoft,third
+mfidniedemcgceagapgdekdbmanojomk,shopping,native,coupert.com,40,1,0.0,0.0,"api-01.coupert.com,api-02.coupert.com,api-03.coupert.com,api-04.coupert.com,pcp.coupert.com,www.coupert.com",0.0,"browse,install_idle",0.1349999904632568,2.6074099181638344,True,easyprivacy,,first
+mfidniedemcgceagapgdekdbmanojomk,shopping,native,coupertsh.com,20,1,0.0,0.0,sjc.coupertsh.com,0.0,"browse,install_idle",0.0060000419616699,2.2603893256898417,False,,,third
+mfidniedemcgceagapgdekdbmanojomk,shopping,native,coupert.io,17,1,0.0,0.0,l.coupert.io,0.0,"browse,install_idle",0.0130001306533813,2.1030208006774247,False,,,third
+mfidniedemcgceagapgdekdbmanojomk,shopping,mitm,google.com,6,3,0.0,0.0,analytics.google.com,0.0,post_idle,0.0029997825622558,0.3333951499202477,True,"easyprivacy,disconnect",Google,third
+mlomiejdfkolichcflejclcbmpeaniij,privacy_vpn,mitm,ghostery.com,57,3,0.0,31487566.0,"cdn.ghostery.com,cdn2.ghostery.com,d.ghostery.com",0.0,install_idle,0.0125000476837158,3.406883139996797,False,,,first
+mlomiejdfkolichcflejclcbmpeaniij,privacy_vpn,native,ghostery.com,19,1,0.0,0.0,"cdn.ghostery.com,cdn2.ghostery.com,d.ghostery.com",0.0,install_idle,0.0119999647140502,3.5148429740066467,False,,,first
+mlomiejdfkolichcflejclcbmpeaniij,privacy_vpn,mitm,wikimedia.org,6,3,0.0,1770.0,upload.wikimedia.org,0.0,browse,0.0,1.7320508075688772,False,,,third
+mlomiejdfkolichcflejclcbmpeaniij,privacy_vpn,mitm,ghostery.net,3,3,0.0,162.0,api.ghostery.net,0.0,install_idle,,,False,,,third
+mlomiejdfkolichcflejclcbmpeaniij,privacy_vpn,native,ghostery.net,1,1,0.0,0.0,api.ghostery.net,0.0,install_idle,,,False,,,third
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,mitm,googleapis.com,27,3,1833.0,14252.0,"firebaseinstallations.googleapis.com,firebaseremoteconfig.googleapis.com,fonts.googleapis.com",0.0,"browse,install_idle",0.6405000686645508,2.601176856572218,False,,Google Ads (Google),third
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,mitm,castify.com,9,3,0.0,534603.0,cdn.castify.com,0.0,install_idle,0.5010000467300415,1.1107977910225784,False,,,third
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,mitm,screencastify.com,6,3,2193.0,0.0,api.screencastify.com,0.0,install_idle,4.996999979019165,0.0033353449431777,False,,,first
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,native,googleapis.com,5,1,0.0,0.0,"firebaseinstallations.googleapis.com,firebaseremoteconfig.googleapis.com,fonts.googleapis.com",0.0,"browse,install_idle",0.2604999542236328,1.993103260706968,False,,Google Ads (Google),third
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,mitm,gstatic.com,3,3,0.0,43884.0,fonts.gstatic.com,0.0,install_idle,,,False,,Google,third
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,native,castify.com,3,1,0.0,0.0,cdn.castify.com,0.0,install_idle,0.2975000143051147,,False,,,third
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,native,screencastify.com,2,1,0.0,0.0,api.screencastify.com,0.0,install_idle,4.998999834060669,,False,,,first
+mmeijimgabbpbgpdklnllpncmdofkcpn,notes_capture,native,gstatic.com,1,1,0.0,0.0,fonts.gstatic.com,0.0,install_idle,,,False,,Google,third
+mnjggcdmjocbbbhaepdhchncahnbgone,adblock,mitm,ajay.app,63,3,0.0,46390.0,sponsor.ajay.app,0.0,browse,0.0009999275207519,3.7661063689564664,False,,,first
+mnjggcdmjocbbbhaepdhchncahnbgone,adblock,native,ajay.app,21,1,0.0,0.0,sponsor.ajay.app,0.0,browse,0.0009999275207519,3.9976897114438534,False,,,first
+mnjggcdmjocbbbhaepdhchncahnbgone,adblock,mitm,youtube.com,9,3,732.0,50135.0,www.youtube.com,0.0,browse,0.0840001106262207,1.483945585955471,False,,Youtube (Google),third
+mnjggcdmjocbbbhaepdhchncahnbgone,adblock,native,youtube.com,3,1,0.0,0.0,www.youtube.com,0.0,browse,0.0559999942779541,,False,,Youtube (Google),third
+neebplgakaahbhdphmkckjjcegoiijjo,shopping,mitm,keepa.com,12,3,0.0,688128.0,"dyn.keepa.com,keepa.com",0.0,install_idle,0.0214405059814453,1.2294442102311034,False,,,first
+neebplgakaahbhdphmkckjjcegoiijjo,shopping,native,keepa.com,3,1,0.0,0.0,"dyn.keepa.com,keepa.com",0.0,install_idle,0.6004999876022339,,False,,,first
+neebplgakaahbhdphmkckjjcegoiijjo,shopping,mitm,amazon.com,1,1,0.0,121377.0,www.amazon.com,0.0,install_idle,,,False,,Amazon.com,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,mitm,capitaloneshopping.com,183,3,8438773.0,261489.0,"capitaloneshopping.com,track.capitaloneshopping.com",0.0,"browse,install_idle,post_idle",0.187000036239624,4.708467612077348,False,,,first
+nenlahapcbofgnanklpelkaejcehkggg,shopping,native,capitaloneshopping.com,53,1,0.0,0.0,"capitaloneshopping.com,track.capitaloneshopping.com",0.0,"browse,install_idle,post_idle",0.1424999237060547,4.498978811827733,False,,,first
+nenlahapcbofgnanklpelkaejcehkggg,shopping,mitm,bing.com,39,3,5458.0,0.0,bat.bing.com,0.0,"browse,post_idle",7.463240146636963,1.259238390671667,True,"easyprivacy,disconnect,ddg",Microsoft,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,mitm,nr-data.net,31,3,48119.0,1006.0,bam.nr-data.net,0.0,"browse,install_idle",0.0023891925811767,2.1121541233601895,True,"easyprivacy,disconnect,ddg",New Relic,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,mitm,ivaws.com,18,3,0.0,5947450.0,files.ivaws.com,0.0,install_idle,0.1050000190734863,1.6299061733634408,False,,,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,native,nr-data.net,11,1,0.0,0.0,bam.nr-data.net,0.0,"browse,install_idle",0.0015000104904174,2.020393073932126,True,"easyprivacy,disconnect,ddg",New Relic,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,mitm,pinterest.com,6,3,0.0,210.0,ct.pinterest.com,0.0,install_idle,2.001999855041504,0.0434755325516351,True,easyprivacy,Pinterest,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,native,bing.com,6,1,0.0,0.0,bat.bing.com,0.0,"browse,post_idle",16.621000051498413,1.1150992831670714,True,"easyprivacy,disconnect,ddg",Microsoft,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,native,ivaws.com,6,1,0.0,0.0,files.ivaws.com,0.0,install_idle,0.059999942779541,1.9593687626351364,False,,,third
+nenlahapcbofgnanklpelkaejcehkggg,shopping,native,pinterest.com,2,1,0.0,0.0,ct.pinterest.com,0.0,install_idle,2.138000011444092,,True,easyprivacy,Pinterest,third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,mitm,hsselite.com,12,3,1065.0,6204.0,"api.hsselite.com,www.hsselite.com",0.0,install_idle,0.0030000209808349,1.476614424332483,False,,,third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,mitm,pango-cloud.com,9,3,2142.0,94809.0,api.pango-cloud.com,0.0,install_idle,0.24399995803833,0.4461335488290873,False,,,third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,mitm,google-analytics.com,6,3,921.0,210.0,www.google-analytics.com,0.0,install_idle,0.0,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,mitm,lokalise.com,4,3,0.0,28362.0,api.lokalise.com,0.0,install_idle,0.4760000705718994,,False,,,third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,native,hsselite.com,4,1,0.0,0.0,"api.hsselite.com,www.hsselite.com",0.0,install_idle,0.002000093460083,1.714700918686578,False,,,third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,native,pango-cloud.com,3,1,0.0,0.0,api.pango-cloud.com,0.0,install_idle,0.4160000085830688,,False,,,third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,native,google-analytics.com,2,1,0.0,0.0,www.google-analytics.com,0.0,install_idle,0.0,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+nlbejmccbhkncgokjcmghpfloaajcffj,privacy_vpn,native,lokalise.com,2,1,0.0,0.0,api.lokalise.com,0.0,install_idle,0.4490001201629638,,False,,,third
+nlipoenfbbikpbjkfpfillcgkoblgpmj,notes_capture,mitm,google-analytics.com,3,3,654.0,0.0,www.google-analytics.com,0.0,install_idle,,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+nlipoenfbbikpbjkfpfillcgkoblgpmj,notes_capture,native,google-analytics.com,1,1,0.0,0.0,www.google-analytics.com,0.0,install_idle,,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,monica.im,272,3,4255.0,4857701.0,"api.monica.im,files.monica.im,monica.im",0.0,"browse,install_idle",0.0829999446868896,2.1052936051362146,False,,,first
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,native,monica.im,63,1,0.0,0.0,"api.monica.im,files.monica.im,monica.im",0.0,"browse,install_idle",0.0695000886917114,2.135304500422731,False,,,first
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,youtube.com,22,3,0.0,1630521.0,www.youtube.com,0.0,browse,0.1750571727752685,2.218646245252727,False,,Youtube (Google),third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,googleusercontent.com,18,3,0.0,3330.0,s2.googleusercontent.com,0.0,browse,12.1204833984375,0.7873276157400919,False,,Google,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,gstatic.com,18,3,0.0,4014.0,"t0.gstatic.com,t2.gstatic.com,t3.gstatic.com",0.0,browse,12.122381925582886,0.7864541862460936,False,,Google,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,clarity.ms,15,1,2788.0,3486.0,k.clarity.ms,0.0,"browse,post_idle",20.91175937652588,0.7445963721367614,True,"easyprivacy,disconnect,ddg",Microsoft,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,microsoft.com,15,3,183.0,603.0,edge.microsoft.com,0.0,"browse,install_idle",8.612119555473328,1.67207575351917,False,,Microsoft,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,native,clarity.ms,7,1,0.0,0.0,k.clarity.ms,0.0,"browse,post_idle",60.955999970436096,0.1453390433121549,True,"easyprivacy,disconnect,ddg",Microsoft,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,google.com,4,2,0.0,0.0,analytics.google.com,0.0,post_idle,22.469335794448853,,True,"easyprivacy,disconnect",Google,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,bbci.co.uk,3,3,0.0,1470.0,static.files.bbci.co.uk,0.0,browse,,,False,,,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,googleapis.com,3,3,0.0,933.0,translate.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,twitter.com,3,3,2383.0,129.0,analytics.twitter.com,0.0,browse,,,True,disconnect,Twitter,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,mitm,wikipedia.org,3,3,0.0,3105.0,en.wikipedia.org,0.0,browse,,,False,,,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,native,googleusercontent.com,3,1,0.0,0.0,s2.googleusercontent.com,0.0,browse,42.59249997138977,,False,,Google,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,native,gstatic.com,3,1,0.0,0.0,"t2.gstatic.com,t3.gstatic.com",0.0,browse,42.63200008869171,,False,,Google,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,native,microsoft.com,3,1,0.0,0.0,edge.microsoft.com,0.0,"browse,install_idle",152.1674998998642,,False,,Microsoft,third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,native,googleapis.com,1,1,0.0,0.0,translate.googleapis.com,0.0,install_idle,,,False,,Google Ads (Google),third
+ofpnmcalabcbjgholdjcjblkibolbppb,productivity,native,twitter.com,1,1,0.0,0.0,analytics.twitter.com,0.0,browse,,,True,disconnect,Twitter,third
+ohahllgiabjaoigichmmfljhkcfikeof,adblock,mitm,adblockultimate.net,24,3,0.0,47897.0,"adblockultimate.net,self.adblockultimate.net",0.0,"browse,install_idle",0.0105619430541992,1.5819477439991412,False,,,first
+ohahllgiabjaoigichmmfljhkcfikeof,adblock,native,adblockultimate.net,2,1,0.0,0.0,adblockultimate.net,0.0,install_idle,4.478999853134155,,False,,,first
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,mitm,bbc-reporting-api.app,12,3,3783.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2804811000823974,1.3556712020680273,False,,,third
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,mitm,launchdarkly.com,12,3,2148.0,18315.0,"clientsdk.launchdarkly.com,clientstream.launchdarkly.com,events.launchdarkly.com",0.0,install_idle,0.3350000381469726,1.1298864876300645,True,easyprivacy,,third
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,mitm,scribehow.com,9,3,51074.0,240.0,"otel.scribehow.com,scribe-api.scribehow.com,usage.scribehow.com",0.0,install_idle,16.29550004005432,1.0939158186814544,False,,,first
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,native,launchdarkly.com,4,1,0.0,0.0,"clientsdk.launchdarkly.com,clientstream.launchdarkly.com,events.launchdarkly.com",0.0,install_idle,0.2070000171661377,1.4604039330273155,True,easyprivacy,,third
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,mitm,ipify.org,3,3,0.0,69.0,api.ipify.org,0.0,install_idle,,,False,,ipify,third
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,native,scribehow.com,3,1,0.0,0.0,"otel.scribehow.com,scribe-api.scribehow.com,usage.scribehow.com",0.0,install_idle,16.44950008392334,,False,,,first
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,native,bbc-reporting-api.app,2,1,0.0,0.0,default.bbc-reporting-api.app,0.0,post_idle,0.2190001010894775,,False,,,third
+okfkdaglfjjjfefdcppliegebpoegaii,notes_capture,native,ipify.org,1,1,0.0,0.0,api.ipify.org,0.0,install_idle,,,False,,ipify,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,bmtr.org,39,3,0.0,22.0,"data-e8.bmtr.org,e4.bmtr.org,e5.bmtr.org",0.0,"browse,install_idle",0.2994999885559082,3.1552190869693524,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,browsec.com,18,3,0.0,347.0,browsec.com,0.0,install_idle,0.0309998989105224,1.393969939066918,False,,,first
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,githubusercontent.com,15,3,0.0,35448.0,gist.githubusercontent.com,0.0,install_idle,0.0145000219345092,1.3931630468072296,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,bmtr.org,13,1,0.0,0.0,"data-e8.bmtr.org,e4.bmtr.org,e5.bmtr.org",0.0,"browse,install_idle",0.3044999837875366,3.40952875408675,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,servefaststatic.work,11,3,0.0,0.0,"de63.servefaststatic.work,de73.servefaststatic.work,lt2.servefaststatic.work,lt38.servefaststatic.work,lt7.servefaststatic.work,lv71.servefaststatic.work,lv72.servefaststatic.work,nl135.servefaststatic.work,uk41.servefaststatic.work",90.9090909090909,install_idle,0.3015000820159912,1.1039089840552527,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cdnnetwork.fun,10,3,0.0,0.0,"dk1.cdnnetwork.fun,gr100.cdnnetwork.fun,il1.cdnnetwork.fun,mx2.cdnnetwork.fun",100.0,install_idle,1.069000005722046,0.4463359424662766,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cachequick.pro,9,3,0.0,0.0,"bg3.cachequick.pro,de3.cachequick.pro,is9.cachequick.pro",100.0,install_idle,0.8385000228881836,0.5231068680363172,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,rapidcdn.click,9,3,0.0,0.0,"au19.rapidcdn.click,hr1.rapidcdn.click,kr13.rapidcdn.click",100.0,install_idle,1.1265000104904177,0.3513592158943353,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,speedycdn.space,9,3,0.0,0.0,"pl21.speedycdn.space,rs14.speedycdn.space,us205.speedycdn.space",100.0,install_idle,0.5649999380111694,0.9960740436254044,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,edgecache.fun,7,3,0.0,0.0,"cy6.edgecache.fun,fi344.edgecache.fun,gr103.edgecache.fun",100.0,install_idle,0.4835001230239868,0.3106870745558304,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,rapidstaticserve.cc,7,2,0.0,0.0,"de87.rapidstaticserve.cc,lv118.rapidstaticserve.cc,lv80.rapidstaticserve.cc,lv99.rapidstaticserve.cc,nl136.rapidstaticserve.cc,nl138.rapidstaticserve.cc,nl140.rapidstaticserve.cc",100.0,install_idle,0.4839999675750732,1.3361151690112385,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,streamlineddata.space,7,3,0.0,0.0,"gr146.streamlineddata.space,jp26.streamlineddata.space,nl20.streamlineddata.space",100.0,install_idle,0.956999897956848,0.135838867571533,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cacheflow.pro,6,3,0.0,0.0,"cl4.cacheflow.pro,ro7.cacheflow.pro",100.0,install_idle,3.3929998874664307,0.0702555334555627,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cdnaccelerate.xyz,6,3,0.0,0.0,"hu23.cdnaccelerate.xyz,usw11.cdnaccelerate.xyz",100.0,install_idle,3.7279999256134033,0.1000080712704519,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,quickcache.click,6,3,0.0,0.0,"lv25.quickcache.click,si3.quickcache.click",100.0,install_idle,1.4900000095367432,0.0648415331691041,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,speedstream.info,6,3,0.0,0.0,"be24.speedstream.info,es7.speedstream.info",100.0,install_idle,0.8259999752044678,0.109436690080773,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,speedstream.live,6,3,0.0,0.0,"fr4.speedstream.live,uk614.speedstream.live",100.0,install_idle,3.616999864578247,0.0408190576129939,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,staticvaultcdn.xyz,6,2,0.0,0.0,"de89.staticvaultcdn.xyz,lt34.staticvaultcdn.xyz,lt8.staticvaultcdn.xyz,nl124.staticvaultcdn.xyz,nl125.staticvaultcdn.xyz",100.0,install_idle,1.1549999713897705,0.7889842153564989,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,browsec.com,6,1,0.0,0.0,browsec.com,0.0,install_idle,0.0260000228881835,1.9518493152265868,False,,,first
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,githubusercontent.com,5,1,0.0,0.0,gist.githubusercontent.com,0.0,install_idle,0.0085000991821289,1.8233151860641668,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cdnexpress.live,4,3,0.0,0.0,"gr81.cdnexpress.live,in22.cdnexpress.live",100.0,install_idle,0.6040000915527344,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,quickcache.website,4,3,0.0,0.0,"fi19.quickcache.website,se16.quickcache.website",100.0,install_idle,2.75,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,speedycdn.xyz,4,2,0.0,0.0,"sg8.speedycdn.xyz,uk30.speedycdn.xyz,us35.speedycdn.xyz",100.0,install_idle,0.3865000009536743,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,rapidstaticserve.cc,4,1,0.0,0.0,"lv186.rapidstaticserve.cc,lv197.rapidstaticserve.cc,nl136.rapidstaticserve.cc,uk39.rapidstaticserve.cc",100.0,install_idle,0.2639999389648437,1.2519476294329672,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,staticvaultcdn.xyz,4,1,0.0,0.0,"de80.staticvaultcdn.xyz,de89.staticvaultcdn.xyz,lt34.staticvaultcdn.xyz,nl124.staticvaultcdn.xyz",100.0,install_idle,0.9470000267028807,0.9384630192641902,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cacheflow.live,3,3,0.0,0.0,za8.cacheflow.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cachequick.info,3,3,0.0,0.0,sg13.cachequick.info,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cachequick.live,3,3,0.0,0.0,at3.cachequick.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cachequick.xyz,3,3,0.0,0.0,lt29.cachequick.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cdnflow.net,3,3,0.0,0.0,"sg4.cdnflow.net,us32.cdnflow.net",100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cdnnetwork.live,3,3,0.0,0.0,cz7.cdnnetwork.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,cloudfront.net,3,3,0.0,11.0,d1igduinadbx5n.cloudfront.net,0.0,install_idle,,,False,,Amazon.com,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,contentboost.click,3,3,0.0,0.0,ch1.contentboost.click,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,contentboost.website,3,3,0.0,0.0,br4.contentboost.website,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,datadistribute.cloud,3,3,0.0,0.0,ie6.datadistribute.cloud,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,datadistribute.live,3,3,0.0,0.0,ca3.datadistribute.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,edgeaccelerator.website,3,3,0.0,0.0,hk11.edgeaccelerator.website,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,edgecache.online,3,3,0.0,0.0,no1.edgecache.online,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,edgecache.xyz,3,3,0.0,0.0,ru6.edgecache.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,fastcontent.live,3,3,0.0,0.0,it3.fastcontent.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,fastfetch.info,3,3,0.0,0.0,ua3.fastfetch.info,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,google-analytics.com,3,3,0.0,0.0,www.google-analytics.com,0.0,install_idle,,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,ipinfo.io,3,3,0.0,729.0,ipinfo.io,0.0,install_idle,,,False,,IDBLLC,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,publicsuffix.org,3,3,0.0,265857.0,publicsuffix.org,0.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,speedstream.click,3,3,0.0,0.0,tr2.speedstream.click,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,staticstream.org,3,3,0.0,0.0,prm.staticstream.org,0.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,staticvaultcdn.org,3,2,0.0,0.0,"de67.staticvaultcdn.org,lt37.staticvaultcdn.org,lv86.staticvaultcdn.org",100.0,install_idle,2.51200008392334,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cachequick.pro,3,1,0.0,0.0,"bg3.cachequick.pro,de3.cachequick.pro,is9.cachequick.pro",100.0,install_idle,0.8274999856948853,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cdnnetwork.fun,3,1,0.0,0.0,"dk1.cdnnetwork.fun,il1.cdnnetwork.fun,mx2.cdnnetwork.fun",100.0,install_idle,1.02400004863739,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,quickcache.click,3,1,0.0,0.0,"gr145.quickcache.click,lv25.quickcache.click,si3.quickcache.click",100.0,install_idle,1.5160000324249268,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,rapidcdn.click,3,1,0.0,0.0,"au19.rapidcdn.click,hr1.rapidcdn.click,kr13.rapidcdn.click",100.0,install_idle,1.0515000820159912,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,speedycdn.space,3,1,0.0,0.0,"pl21.speedycdn.space,rs14.speedycdn.space,us205.speedycdn.space",100.0,install_idle,0.5160000324249268,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,bd-assets.com,2,2,0.0,0.0,"uk34.bd-assets.com,us28.bd-assets.com",100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,fastcontent.xyz,2,2,0.0,0.0,gr21.fastcontent.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,rapidcdn.xyz,2,2,0.0,0.0,"sg2.rapidcdn.xyz,sg9.rapidcdn.xyz",100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cacheflow.pro,2,1,0.0,0.0,"cl4.cacheflow.pro,ro7.cacheflow.pro",100.0,install_idle,3.253000020980835,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cdnaccelerate.xyz,2,1,0.0,0.0,"hu23.cdnaccelerate.xyz,usw11.cdnaccelerate.xyz",100.0,install_idle,3.300999879837036,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cdnnetwork.live,2,1,0.0,0.0,"cz7.cdnnetwork.live,fi340.cdnnetwork.live",100.0,install_idle,0.5039999485015869,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,edgecache.fun,2,1,0.0,0.0,"cy6.edgecache.fun,gr103.edgecache.fun",100.0,install_idle,0.7430000305175781,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,speedstream.info,2,1,0.0,0.0,"be24.speedstream.info,es7.speedstream.info",100.0,install_idle,0.7850000858306885,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,speedstream.live,2,1,0.0,0.0,"fr4.speedstream.live,uk614.speedstream.live",100.0,install_idle,3.559000015258789,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,streamlineddata.space,2,1,0.0,0.0,"jp26.streamlineddata.space,nl20.streamlineddata.space",100.0,install_idle,1.0,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,datadispatch.xyz,1,1,0.0,0.0,fi337.datadispatch.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,datafrenzy.org,1,1,0.0,0.0,sg5.datafrenzy.org,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,edgeaccelerator.xyz,1,1,0.0,0.0,uk23.edgeaccelerator.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,edgecache.live,1,1,0.0,0.0,fi336.edgecache.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,frmdom.com,1,1,0.0,0.0,us24.frmdom.com,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,streamlineddata.pro,1,1,0.0,0.0,sg7.streamlineddata.pro,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,mitm,swiftcdn.org,1,1,0.0,0.0,uk37.swiftcdn.org,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,bd-assets.com,1,1,0.0,0.0,us28.bd-assets.com,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cacheflow.live,1,1,0.0,0.0,za8.cacheflow.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cachequick.info,1,1,0.0,0.0,sg13.cachequick.info,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cachequick.live,1,1,0.0,0.0,at3.cachequick.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cachequick.xyz,1,1,0.0,0.0,lt29.cachequick.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cdnexpress.live,1,1,0.0,0.0,in22.cdnexpress.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cdnflow.net,1,1,0.0,0.0,sg4.cdnflow.net,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,cloudfront.net,1,1,0.0,0.0,d1igduinadbx5n.cloudfront.net,0.0,install_idle,,,False,,Amazon.com,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,contentboost.click,1,1,0.0,0.0,ch1.contentboost.click,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,contentboost.website,1,1,0.0,0.0,br4.contentboost.website,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,contentnode.net,1,1,0.0,0.0,uk25.contentnode.net,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,datadistribute.cloud,1,1,0.0,0.0,ie6.datadistribute.cloud,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,datadistribute.live,1,1,0.0,0.0,ca3.datadistribute.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,edgeaccelerator.website,1,1,0.0,0.0,hk11.edgeaccelerator.website,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,edgeaccelerator.xyz,1,1,0.0,0.0,sg10.edgeaccelerator.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,edgecache.live,1,1,0.0,0.0,fi336.edgecache.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,edgecache.online,1,1,0.0,0.0,no1.edgecache.online,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,edgecache.xyz,1,1,0.0,0.0,ru6.edgecache.xyz,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,fastcontent.live,1,1,0.0,0.0,it3.fastcontent.live,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,fastfetch.info,1,1,0.0,0.0,ua3.fastfetch.info,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,google-analytics.com,1,1,0.0,0.0,www.google-analytics.com,0.0,install_idle,,,True,"easyprivacy,disconnect,ddg",Google Analytics (Google),third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,ipinfo.io,1,1,0.0,0.0,ipinfo.io,0.0,install_idle,,,False,,IDBLLC,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,publicsuffix.org,1,1,0.0,0.0,publicsuffix.org,0.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,quickcache.website,1,1,0.0,0.0,se16.quickcache.website,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,servefaststatic.work,1,1,0.0,0.0,lt24.servefaststatic.work,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,speedstream.click,1,1,0.0,0.0,tr2.speedstream.click,100.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,staticstream.org,1,1,0.0,0.0,prm.staticstream.org,0.0,install_idle,,,False,,,third
+omghfjlpggmjjaagoclmmobgdodcjboh,privacy_vpn,native,swiftcdn.org,1,1,0.0,0.0,us31.swiftcdn.org,100.0,install_idle,,,False,,,third
+pioclpoplcdbaefihamjohnefbikjilc,notes_capture,mitm,evernote.com,9,3,291.0,2541.0,www.evernote.com,0.0,install_idle,0.1180000305175781,1.088009903077239,False,,Bending Spoons,first
+pioclpoplcdbaefihamjohnefbikjilc,notes_capture,native,evernote.com,3,1,0.0,0.0,www.evernote.com,0.0,install_idle,0.1260000467300415,,False,,Bending Spoons,first
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,cxense.com,6,3,0.0,120.0,"comcluster.cxense.com,id.cxense.com",0.0,browse,1.000999927520752,0.000576677181298,True,"easyprivacy,disconnect,ddg",Piano Software,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,amazon-adsystem.com,3,3,0.0,9.0,s.amazon-adsystem.com,0.0,browse,,,True,"easylist,disconnect,ddg",Amazon.com,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,at-o.net,3,3,0.0,0.0,a1-api-bbc-com-cddc.at-o.net,0.0,browse,,,True,"easyprivacy,disconnect",Piano,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,dotmetrics.net,3,3,0.0,0.0,uk-script.dotmetrics.net,0.0,browse,,,True,"easyprivacy,disconnect",Dotmetrics,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,dv.tech,3,3,0.0,33.0,vtrk.dv.tech,0.0,browse,,,True,"easyprivacy,disconnect,ddg",dv.tech,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,edigitalsurvey.com,3,3,0.0,3441.0,edigitalsurvey.com,0.0,browse,,,True,easyprivacy,,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,eff.org,3,3,0.0,42312.0,www.eff.org,0.0,install_idle,,,False,,,first
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,optimizely.com,3,3,0.0,0.0,logx.optimizely.com,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Optimizely,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,mitm,speedcurve.com,3,3,0.0,27.0,cdn.speedcurve.com,0.0,browse,,,True,"easyprivacy,disconnect",Embrace,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,cxense.com,2,1,0.0,0.0,"comcluster.cxense.com,id.cxense.com",0.0,browse,1.001999855041504,,True,"easyprivacy,disconnect,ddg",Piano Software,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,amazon-adsystem.com,1,1,0.0,0.0,s.amazon-adsystem.com,0.0,browse,,,True,"easylist,disconnect,ddg",Amazon.com,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,dotmetrics.net,1,1,0.0,0.0,uk-script.dotmetrics.net,0.0,browse,,,True,"easyprivacy,disconnect",Dotmetrics,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,dv.tech,1,1,0.0,0.0,vtrk.dv.tech,0.0,browse,,,True,"easyprivacy,disconnect,ddg",dv.tech,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,edigitalsurvey.com,1,1,0.0,0.0,edigitalsurvey.com,0.0,browse,,,True,easyprivacy,,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,eff.org,1,1,0.0,0.0,www.eff.org,0.0,install_idle,,,False,,,first
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,optimizely.com,1,1,0.0,0.0,logx.optimizely.com,0.0,browse,,,True,"easyprivacy,disconnect,ddg",Optimizely,third
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,privacy_vpn,native,speedcurve.com,1,1,0.0,0.0,cdn.speedcurve.com,0.0,browse,,,True,"easyprivacy,disconnect",Embrace,third

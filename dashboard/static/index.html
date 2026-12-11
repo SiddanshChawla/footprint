@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Footprint · Extension network lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='4' fill='white'/%3E%3C/svg%3E">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem("fp-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/vendor/chart.umd.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to results</a>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="/" aria-label="Footprint home">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+        <rect width="32" height="32" rx="9" fill="url(#lg)"/>
+        <circle cx="16" cy="16" r="3.2" fill="#fff"/>
+        <path d="M9.5 16a6.5 6.5 0 0 1 13 0M6 16a10 10 0 0 1 20 0" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity=".85"/>
+      </svg>
+      <span class="logo-text"><strong>Footprint</strong><small>Extension network lab</small></span>
+    </a>
+    <div class="nav-actions">
+      <a class="ghost-link" id="prior-link" href="#prior-work">Prior work</a>
+      <a class="ghost-link" href="/api/docs" target="_blank" rel="noopener">API</a>
+      <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to light theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="command" aria-labelledby="cmd-title">
+    <h1 id="cmd-title">What is your extension really sending?</h1>
+    <p class="lede">Paste a Chrome Web Store link. We install it in a clean, instrumented Chrome, browse a fixed set of pages, and trace every request it makes, live.</p>
+    <form id="analyze-form" class="cmd-card" novalidate>
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="ext-url" class="sr-only">Chrome Web Store link or extension ID</label>
+        <input id="ext-url" name="url" type="text" autocomplete="off" spellcheck="false"
+               placeholder="chromewebstore.google.com/detail/…  or a 32-letter extension ID" required>
+        <button type="submit" class="btn-primary" id="analyze-btn">
+          <span>Analyze</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+      <div class="cmd-options">
+        <fieldset class="segmented" id="profile-group">
+          <legend class="sr-only">Measurement depth</legend>
+        </fieldset>
+        <label class="select-wrap">
+          <span>Category</span>
+          <select id="category" name="category"><option value="">Auto</option></select>
+        </label>
+        <label class="switch">
+          <input id="force-new" name="force_new" type="checkbox">
+          <span class="track" aria-hidden="true"><span class="thumb"></span></span>
+          <span>Re-crawl even if data exists</span>
+        </label>
+      </div>
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+    </form>
+  </section>
+
+  <div class="shell">
+    <aside class="sidebar" aria-labelledby="sidebar-title">
+      <div class="side-head">
+        <h2 id="sidebar-title">Extensions</h2>
+        <span id="ext-count" class="pill"></span>
+      </div>
+      <div class="side-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="filter" class="sr-only">Filter extensions</label>
+        <input id="filter" type="search" placeholder="Filter…" autocomplete="off">
+      </div>
+      <ul id="ext-list" class="ext-list"></ul>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <section id="empty" class="empty">
+        <div class="orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+        <h2>Pick an extension, or paste a new one</h2>
+        <p class="muted">A quick measurement takes about five minutes. Results stream in after the first session.</p>
+        <ol class="how">
+          <li><strong>Install</strong><span>Fresh Chrome profile, one extension, traffic through an inspecting proxy.</span></li>
+          <li><strong>Browse</strong><span>Ten pages seeded with unique synthetic IDs and form values.</span></li>
+          <li><strong>Attribute</strong><span>Chrome's own logs separate extension traffic from page traffic.</span></li>
+        </ol>
+      </section>
+
+      <section id="prior" hidden aria-labelledby="prior-title">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 id="prior-title">How does this compare with earlier studies?</h2>
+              <p class="sub">Our full crawl next to Starov &amp; Nikiforakis (WWW 2017), Ex-Ray (ACSAC 2017), and Arcanum (USENIX Security 2024). Prior figures are from the papers; hover a value for its section or table. Same table as <code>make compare</code>.</p>
+            </div>
+          </div>
+          <p id="prior-error" class="form-error" role="alert" hidden></p>
+          <div class="table-wrap"><table id="prior-table" class="prior-table"></table></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><h3>Same extensions, years later</h3><p class="sub" id="overlap-sub">Extensions in our set that an earlier study flagged, and what we see now.</p></div></div>
+          <div class="table-wrap"><table id="overlap-table"></table></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><h3>Read with care</h3><p class="sub">Why the rates aren't directly comparable.</p></div></div>
+          <ul id="prior-caveats" class="caveats"></ul>
+        </div>
+      </section>
+
+      <section id="detail" hidden>
+        <div class="hero card">
+          <div id="hero-avatar" class="avatar xl" aria-hidden="true"></div>
+          <div class="hero-text">
+            <h2 id="ext-name"></h2>
+            <div id="ext-meta" class="meta-chips"></div>
+          </div>
+          <div class="hero-actions">
+            <a id="store-link" class="btn-ghost" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
+              Web Store
+            </a>
+            <button type="button" id="reanalyze-btn" class="btn-soft">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg>
+              Re-run
+            </button>
+          </div>
+          <ul id="signals" class="signals" aria-label="Key signals"></ul>
+        </div>
+
+        <section id="job-panel" class="card job" aria-labelledby="job-title" hidden>
+          <div class="job-head">
+            <div>
+              <h3 id="job-title"><span class="live-dot" aria-hidden="true"></span>Measuring</h3>
+              <p id="progress-label" class="progress-label" role="status" aria-live="polite"></p>
+            </div>
+            <span id="job-status" class="badge"></span>
+          </div>
+          <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+          <ol id="job-stages" class="stepper"></ol>
+          <div class="live-grid">
+            <div class="live-stats">
+              <div class="stat"><span id="live-total">0</span><small>requests this run</small></div>
+              <div class="stat"><span id="live-hosts">0</span><small>distinct hosts</small></div>
+              <div class="stat accent"><span id="live-ext">0</span><small>from the extension</small></div>
+            </div>
+            <div class="terminal">
+              <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>extension requests · live</span></div>
+              <ul id="live-feed" class="live-feed"></ul>
+            </div>
+          </div>
+          <details class="job-log">
+            <summary>Job log</summary>
+            <ul id="job-log"></ul>
+          </details>
+        </section>
+
+        <section id="no-data" class="card note" hidden>
+          <p>No completed measurement for this extension yet. Press <strong>Re-run</strong> or paste its link above.</p>
+        </section>
+
+        <div id="results" hidden>
+          <div class="tabs" role="tablist" aria-label="Result sections" id="tabs">
+            <button role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true">Overview</button>
+            <button role="tab" id="tab-destinations" aria-controls="panel-destinations" aria-selected="false" tabindex="-1">Destinations <span class="count" id="count-destinations"></span></button>
+            <button role="tab" id="tab-leaks" aria-controls="panel-leaks" aria-selected="false" tabindex="-1">Data leaks <span class="count" id="count-leaks"></span></button>
+            <button role="tab" id="tab-tls" aria-controls="panel-tls" aria-selected="false" tabindex="-1">TLS <span class="count" id="count-tls"></span></button>
+            <button role="tab" id="tab-behavior" aria-controls="panel-behavior" aria-selected="false" tabindex="-1">Behavior</button>
+            <button role="tab" id="tab-requests" aria-controls="panel-requests" aria-selected="false" tabindex="-1">Requests <span class="count" id="count-requests"></span></button>
+            <button role="tab" id="tab-runs" aria-controls="panel-runs" aria-selected="false" tabindex="-1">Runs <span class="count" id="count-runs"></span></button>
+          </div>
+
+          <section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" class="panel">
+            <div class="kpis" id="kpis"></div>
+            <div class="grid-2-1">
+              <div class="card">
+                <div class="card-head"><div><h3>Who does it talk to?</h3><p class="sub">Extension requests per run, by site. <span class="key bad"></span> on a tracker list.</p></div></div>
+                <div class="chart-box tall"><canvas id="chart-domains" role="img"></canvas></div>
+              </div>
+              <div class="card">
+                <div class="card-head"><div><h3>Attribution</h3><p class="sub">All requests in this extension's runs.</p></div></div>
+                <div class="chart-box tall"><canvas id="chart-labels" role="img"></canvas></div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-head">
+                <div><h3>When does it talk?</h3><p class="sub">Each dot is one extension request. Bands: install idle, each page, post-browse idle.</p></div>
+                <label class="select-wrap compact"><span>Run</span><select id="timeline-run"></select></label>
+              </div>
+              <div class="chart-box tall"><canvas id="chart-timeline" role="img"></canvas></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><div><h3>Findings</h3><p class="sub">Plain-language summary of this measurement.</p></div></div>
+              <div id="findings"></div>
+            </div>
+          </section>
+
+          <section role="tabpanel" id="panel-destinations" aria-labelledby="tab-destinations" class="panel" hidden>
+            <div class="card">
+              <div class="card-head">
+                <div><h3>Destinations</h3><p class="sub">Grouped by site. "Periodic" flags timer-like request spacing.</p></div>
+                <label class="filter-wrap"><span class="sr-only">Filter destinations</span><input id="domain-filter" type="search" placeholder="Filter sites, orgs…"></label>
+              </div>
+              <div class="table-wrap"><table id="domains-table"></table></div>
+            </div>
+          </section>
+
+          <section role="tabpanel" id="panel-leaks" aria-labelledby="tab-leaks" class="panel" hidden>
+            <div class="card">
+              <div class="card-head"><div><h3>Data leaving the browser</h3><p class="sub">Seeded synthetic IDs, typed form values, and visited URLs found in extension traffic after decoding (URL, base64, hex, LZString, gzip, hashes).</p></div></div>
+              <div class="table-wrap"><table id="leaks-table"></table></div>
+            </div>
+          </section>
+
+          <section role="tabpanel" id="panel-tls" aria-labelledby="tab-tls" class="panel" hidden>
+            <div class="card">
+              <div class="card-head">
+                <div><h3>Security assessment</h3><p class="sub">Each host the extension contacted, graded from the active scan and the certificate chains Chrome received: protocol versions, cipher suites, known TLS vulnerabilities, certificate trust, and whether the CA is compromised or distrusted (CA watchlist, incl. the Oct 2026 eMudhra keys). A = no issues, F = critical.</p></div>
+                <div class="grade-big" id="tls-grade" aria-live="polite"></div>
+              </div>
+              <div id="tls-alerts"></div>
+              <div class="ca-strip" id="ca-strip"></div>
+              <div class="table-wrap"><table id="security-table"></table></div>
+            </div>
+            <div class="grid-1-2">
+              <div class="card">
+                <div class="card-head"><div><h3>Negotiated by Chrome</h3><p class="sub">Native (no-proxy) runs.</p></div></div>
+                <div class="chart-box"><canvas id="chart-tls" role="img"></canvas></div>
+              </div>
+              <div class="card">
+                <div class="card-head"><div><h3>Protocol, cipher, issuer</h3><p class="sub">Per combination seen in extension traffic.</p></div></div>
+                <div class="table-wrap"><table id="tls-table"></table></div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-head"><div><h3>Server scan</h3><p class="sub">sslyze scan of each HTTPS host the extension contacted: legacy protocols, CA, key, certificate lifetime, HSTS.</p></div></div>
+              <div class="table-wrap"><table id="scan-table"></table></div>
+            </div>
+          </section>
+
+          <section role="tabpanel" id="panel-behavior" aria-labelledby="tab-behavior" class="panel" hidden>
+            <div class="grid-2">
+              <div class="card">
+                <div class="card-head"><div><h3>Permissions</h3><p class="sub">Declared in the manifest.</p></div></div>
+                <div id="permissions"></div>
+              </div>
+              <div class="card">
+                <div class="card-head"><div><h3>Chrome API usage</h3><p class="sub">From Chrome's extension activity log.</p></div></div>
+                <div class="table-wrap"><table id="api-table"></table></div>
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="card">
+                <div class="card-head"><div><h3>What the store listing says</h3><p class="sub">Chrome Web Store privacy disclosure, compared with what was measured.</p></div></div>
+                <div id="disclosure"></div>
+              </div>
+              <div class="card">
+                <div class="card-head"><div><h3>Who is first party?</h3><p class="sub">Developer domains from the store listing and manifest, plus domains DuckDuckGo says the developer owns. Everything else is third party.</p></div></div>
+                <div id="first-party"></div>
+              </div>
+            </div>
+          </section>
+
+          <section role="tabpanel" id="panel-requests" aria-labelledby="tab-requests" class="panel" hidden>
+            <div class="card">
+              <div class="card-head">
+                <div><h3>Requests</h3><p id="req-count" class="sub"></p></div>
+                <label class="filter-wrap"><span class="sr-only">Filter requests</span><input id="req-filter" type="search" placeholder="host, label, phase…"></label>
+              </div>
+              <div class="table-wrap tall"><table id="requests-table"></table></div>
+            </div>
+          </section>
+
+          <section role="tabpanel" id="panel-runs" aria-labelledby="tab-runs" class="panel" hidden>
+            <div class="card">
+              <div class="card-head"><div><h3>Runs</h3><p class="sub">Each run is a fresh Chrome profile. Degraded runs are retried and excluded.</p></div></div>
+              <div class="table-wrap"><table id="runs-table"></table></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

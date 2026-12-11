@@ -1,0 +1,58 @@
+# Global settings for the crawler and analysis. Paths are relative to the repo root.
+
+chrome:
+  # Chrome for Testing channel ("Stable", "Beta", ...) or an exact version
+  # like "141.0.7390.54". scripts/install_chrome.py resolves this and writes
+  # the pinned version + binary paths to browsers/chrome.json. Every team
+  # member should crawl with the same pinned version.
+  version: "154.0.8037.92"
+  headless: false            # --headless=new supports extensions; use for unattended crawls
+  window_size: [1366, 900]
+  # chromedriver adds some default switches; list ones to drop here.
+  exclude_switches: ["enable-automation"]
+  extra_args: []
+
+proxy:
+  mitmdump: .venv-mitm/bin/mitmdump
+  host: 127.0.0.1
+  port: 8080
+  confdir: ~/.mitmproxy       # mitmproxy CA lives here
+  save_flows: true            # also write a raw .mitm flow file per run
+
+testsite:
+  # Controlled pages and ground-truth beacon endpoints are served under this
+  # reserved TLD. In mitm mode the proxy addon serves them; in native mode
+  # Chrome's --host-resolver-rules maps them to the local server.
+  domain: cnstest.test
+  port: 8765
+
+session:
+  install_idle_s: 60
+  page_dwell_s: 25
+  post_idle_s: 60
+  page_load_timeout_s: 45
+  typing_delay_ms: 40         # per-character delay when filling forms (keystroke capture)
+  keep_profile: false         # keep the Chrome profile dir after each run
+
+crawl:
+  reps_mitm: 3
+  reps_native: 1
+  # One baseline after every N extension runs (per mode). More baselines make
+  # the baseline diff more precise, since real sites' ad/tracker traffic drifts.
+  baseline_every: 2
+  max_retries: 1              # re-run degraded/failed sessions this many times
+  # Baseline-diff filter: a host only counts as extension-induced (diff-only)
+  # if it shows up in at least this many of the extension's runs (capped at the
+  # number of runs it has) and in no baseline run.
+  diff_min_runs: 2
+
+paths:
+  extensions_csv: extensions/extensions.csv
+  workload: config/workload.yaml
+  data_raw: data/raw
+  data_processed: data/processed
+  crx: data/crx
+  certs: data/certs
+  profiles: data/profiles
+  lists: data/lists
+  browsers: browsers

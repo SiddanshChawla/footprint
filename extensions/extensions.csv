@@ -1,0 +1,84 @@
+# Extension list. source = "cws" (downloaded by extensions/download.py) or a
+# repo-relative path to an unpacked extension (ground-truth test extensions).
+# Study set: 5 categories x 13-16 MV3 extensions (69 total), picked from the most-installed
+# in each category. IDs are verified by `make download` (the CRX key must map
+# to the ID); confirm user counts on the Chrome Web Store before the full crawl.
+#
+# notes starting with "risky:" mark extensions with a public record of data
+# collection, sold user data, or security problems. They are part of the study
+# set (in their real category) and are good for exercising the dashboard:
+#   .venv/bin/python -m crawler.run_crawl --ids <id> ...   or paste the CWS link in the dashboard
+ext_id,name,category,source,notes
+akeooebihjdmhiihihbpobanpkaiinhi,GT background beacons,groundtruth,testpages/groundtruth/gt_background,service worker install/tab/alarm/http beacons
+klgeeonpiihcopijoigdcpkedkdkocfl,GT content-script fetch,groundtruth,testpages/groundtruth/gt_content,content-script fetch + form value exfil
+popjglfidflcjmmjamgbojgcbgohdoai,GT injected pixel,groundtruth,testpages/groundtruth/gt_injected,content script injects tracking pixel
+bpbpcphbbimodflibbpiiggeoefacolb,TLS test: weak servers,tlstest,testpages/groundtruth/tls_weak,badssl.com hosts with known TLS/CA grades (dashboard demo; excluded from metrics)
+ddkjiahejlhfcafbddmgiahcphecmpfh,uBlock Origin Lite,adblock,cws,
+gighmmpiobklfepjocnamgkkbiglidom,AdBlock,adblock,cws,
+cfhdojbkjhnklbpkdaibdccddilifddb,Adblock Plus,adblock,cws,
+bgnkhhnnamicmpeenaelnjfhikgbkllg,AdGuard AdBlocker,adblock,cws,
+ohahllgiabjaoigichmmfljhkcfikeof,AdBlocker Ultimate,adblock,cws,
+lgblnfidahcdcjddiepkckcfdhpknnjh,Stands AdBlocker,adblock,cws,
+bkkbcggnhapdmkeljlodobbkopceiche,Poper Blocker,adblock,cws,
+cmedhionkhpnakcndndgjdbohmhepckk,Adblock for Youtube,adblock,cws,
+mnjggcdmjocbbbhaepdhchncahnbgone,SponsorBlock,adblock,cws,
+gekdekpbfehejjiecgonmgmepbdnaggp,Total Adblock,adblock,cws,
+jeoacafpbcihiomhlakheieifhpjdfeo,Disconnect,adblock,cws,
+aefkmifgmaafnojlojpnekbpbmjiiogg,Popup Blocker (strict),adblock,cws,
+dgjbaljgolmlcmmklmmeafecikidmjpi,Adblock Ad Blocker Pro,adblock,cws,lesser-known adblocker (copycat-style name)
+eimadpbcbfnmbkopoojfekhnkhdbieeh,Dark Reader,productivity,cws,
+kbfnbcaeplbcioakkpcpgfkobkghlhen,Grammarly,productivity,cws,
+aapbdbdomjkkjkaonfhkkikfgjllcleb,Google Translate,productivity,cws,
+hdokiejnpimakedhajhdlcegeplioahd,LastPass,productivity,cws,password manager (account needed: partially exercised)
+nngceckbapebfimnlniiiahkandclblb,Bitwarden,productivity,cws,password manager (account needed: partially exercised)
+aeblfdkhhhdcdjpifhhbdiojplfjncoa,1Password,productivity,cws,password manager (account needed: partially exercised)
+jldhpllghnbhlbpcmnajkpdmadaolakh,Todoist,productivity,cws,account needed: partially exercised
+dhdgffkkebhmkfjojejmpbldmpobfkfo,Tampermonkey,productivity,cws,
+gppongmhjkpfnbhagpmjfkannfbllamg,Wappalyzer,productivity,cws,
+bhlhnicpbhignbdhedgjhgdocnmhomnp,ColorZilla,productivity,cws,
+nffaoalbilbmmfgbnbgppjihopabppdk,Video Speed Controller,productivity,cws,
+gebbhagfogifgggkldgodflihgfeippi,Return YouTube Dislike,productivity,cws,
+laookkfknpbbblfpciffpaejjkokdgca,Momentum,productivity,cws,
+iidnbdjijdkbmajdffnidomddglmieko,QuillBot,productivity,cws,
+ofpnmcalabcbjgholdjcjblkibolbppb,Monica AI,productivity,cws,AI sidebar with access to page content
+difoiogjjojoaoomphldepapgpbgkhkb,Sider AI,productivity,cws,AI sidebar with access to page content
+bmnlcjabgnpnenekpadlanbbkooimhnj,PayPal Honey,shopping,cws,risky: 2024-25 reports of affiliate-cookie replacement
+nenlahapcbofgnanklpelkaejcehkggg,Capital One Shopping,shopping,cws,risky: collects browsing history for price comparison
+chhjbpecpncaggjpdakmflnfcopglcmi,Rakuten Cash Back,shopping,cws,
+neebplgakaahbhdphmkckjjcegoiijjo,Keepa,shopping,cws,
+ghnomdcacenbmilgjigehppbamfndblo,The Camelizer,shopping,cws,
+jjfblogammkiefalfpafidabbnamoknm,RetailMeNot Deal Finder,shopping,cws,
+mfidniedemcgceagapgdekdbmanojomk,Coupert,shopping,cws,
+eofcbnmajmjmplflapaojjnihcjkigck,Avast SafePrice,shopping,cws,risky: Avast fined by FTC (2024) for selling browsing data via Jumpshot
+hoklmmgfnpapgjgcpechhaamimifchmp,Similarweb,shopping,cws,risky: built to collect browsing data for traffic analytics
+bhmmomiinigofkjcapegjjndpbikblnp,WOT Website Security,shopping,cws,risky: 2016 sale of identifiable browsing histories
+pccckmaobkjjboncdfnnofkonhgpceea,Hover Zoom+,shopping,cws,fork of Hover Zoom (original was sold and added data collection)
+mfaedmjlefifhnhpgipjjiiekchaimpk,Ibotta,shopping,cws,
+jigflhhckdjdefdjmodlkomnmdonfbbn,Joko,shopping,cws,account needed: partially exercised
+mlomiejdfkolichcflejclcbmpeaniij,Ghostery,privacy_vpn,cws,
+pkehgijcmpdhfbdbbnkijodmdjhbjlgp,Privacy Badger,privacy_vpn,cws,
+bkdgflcldnnnapblkhphbgpggdiikppg,DuckDuckGo Privacy Essentials,privacy_vpn,cws,
+gkojfkhlekighikafcpjkiklfbnlmeio,Hola VPN,privacy_vpn,cws,risky: peer-to-peer VPN that resold users' bandwidth (Luminati/Bright Data)
+eppiocemhmnlbhjplcgkofciiegomcon,Urban VPN Proxy,privacy_vpn,cws,risky: 2025 reports of harvesting AI chatbot conversations
+bihmplhobchoageeokmgbdihknkjbknd,Touch VPN,privacy_vpn,cws,risky: free VPN; proxy may route around mitmproxy (check NetLog)
+majdfhpaihoncoakbjgbdhglocklcgno,VeePN,privacy_vpn,cws,free VPN; proxy may route around mitmproxy
+omghfjlpggmjjaagoclmmobgdodcjboh,Browsec VPN,privacy_vpn,cws,free VPN; proxy may route around mitmproxy
+hnmpcagpplmpfojmgmnngilcnanddlhb,Windscribe,privacy_vpn,cws,VPN; proxy may route around mitmproxy
+jplgfhpmjnbigmhklmmbgecoobifkmpa,Proton VPN,privacy_vpn,cws,account needed: partially exercised
+nlbejmccbhkncgokjcmghpfloaajcffj,Hotspot Shield,privacy_vpn,cws,VPN; proxy may route around mitmproxy
+fihnjjcciajhdojfnbdddfaoknhalnja,I don't care about cookies,privacy_vpn,cws,risky: acquired by Avast (2022)
+mdjildafknihdffpkfmmpnpoiajfjnjd,Consent-O-Matic,privacy_vpn,cws,
+gomekmidlodglbbmalcneegieacbdmki,Avast Online Security,privacy_vpn,cws,risky: Avast fined by FTC (2024) for selling browsing data via Jumpshot
+liecbddmkiiihnedobmlmillhodjkdmb,Loom,notes_capture,cws,account needed: partially exercised
+nlipoenfbbikpbjkfpfillcgkoblgpmj,Awesome Screenshot,notes_capture,cws,
+pioclpoplcdbaefihamjohnefbikjilc,Evernote Web Clipper,notes_capture,cws,account needed: partially exercised
+knheggckgoiihginacbkhaalnibhilkk,Notion Web Clipper,notes_capture,cws,account needed: partially exercised
+fdpohaocaechififmbbbbbknoalclacl,GoFullPage,notes_capture,cws,
+mbniclmhobmnbdlbpiphghaielnnpgdp,Lightshot,notes_capture,cws,
+mmeijimgabbpbgpdklnllpncmdofkcpn,Screencastify,notes_capture,cws,account needed: partially exercised
+gojbdfnpnhogfdgjbigejoaolejmgdhk,OneNote Web Clipper,notes_capture,cws,account needed: partially exercised
+okfkdaglfjjjfefdcppliegebpoegaii,Scribe,notes_capture,cws,account needed: partially exercised
+ekhagklcjbdpajgpjgmbionohlpdbjgc,Zotero Connector,notes_capture,cws,
+ldgfbffkinooeloadekpmfoklnobpien,Raindrop.io,notes_capture,cws,account needed: partially exercised
+bjfhmglciegochdpefhhlphglcehbmek,Hypothesis,notes_capture,cws,
+mcbpblocgmgfnpjjppndjkmgjaogfceg,FireShot,notes_capture,cws,
