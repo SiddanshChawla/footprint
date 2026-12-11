@@ -1,6 +1,6 @@
 # Footprint
 
-Mapping the network footprint of browser extensions. CS 6612 measurement project (Aarushi Bansal, Shivani Karthikeyan, Siddansh Chawla).
+Mapping the network footprint of browser extensions. CS-6262 Computer Network Security - Project (Aarushi Bansal, Shivani Karthikeyan, Siddansh Chawla).
 
 Footprint measures which destinations popular Manifest V3 Chrome extensions
 contact, how that traffic is protected (TLS version, cipher suite,
