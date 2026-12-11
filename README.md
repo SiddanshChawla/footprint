@@ -102,6 +102,8 @@ what it actually negotiated.
 
 ## Dashboard
 
+![Footprint dashboard showing results for the Honey extension](docs/dashboard.png)
+
 ```sh
 make dashboard            # then open http://127.0.0.1:8000
 ```
